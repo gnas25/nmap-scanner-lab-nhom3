@@ -1,0 +1,927 @@
+# Nmap 7.99 scan initiated Mon Dec 21 06:48:26 2026 as: /usr/lib/nmap/nmap -sS -sV --script vuln --script-timeout 15s -p 21,25,80,139,445,5432 -oA /home/lilzieus/nmap_lab/outputs/lab_kichban4_vuln 192.168.56.102
+Nmap scan report for 192.168.56.102
+Host is up (0.000052s latency).
+
+PORT     STATE SERVICE     VERSION
+21/tcp   open  ftp         vsftpd 2.3.4
+| vulners: 
+|   vsftpd 2.3.4: 
+|     	PACKETSTORM:162145	10.0	https://vulners.com/packetstorm/PACKETSTORM:162145	*EXPLOIT*
+|     	MSF:EXPLOIT-UNIX-FTP-VSFTPD_234_BACKDOOR-	10.0	https://vulners.com/metasploit/MSF:EXPLOIT-UNIX-FTP-VSFTPD_234_BACKDOOR-	*EXPLOIT*
+|     	KS:SCANNER-TCP-CVE_2011_2523_DETECT	10.0	https://vulners.com/kittysploit/KS:SCANNER-TCP-CVE_2011_2523_DETECT	*EXPLOIT*
+|     	KS:EXPLOITS-LINUX-MISC-VSFTPD_CVE_2011_2523_RCE	10.0	https://vulners.com/kittysploit/KS:EXPLOITS-LINUX-MISC-VSFTPD_CVE_2011_2523_RCE	*EXPLOIT*
+|     	FEA24DDE-72FF-5445-B198-9E2D5322DC86	10.0	https://vulners.com/githubexploit/FEA24DDE-72FF-5445-B198-9E2D5322DC86	*EXPLOIT*
+|     	EDB-ID:49757	10.0	https://vulners.com/exploitdb/EDB-ID:49757	*EXPLOIT*
+|     	EDB-ID:17491	10.0	https://vulners.com/exploitdb/EDB-ID:17491	*EXPLOIT*
+|     	ED5791E3-8935-5632-A403-CB7E7FA26CB0	10.0	https://vulners.com/githubexploit/ED5791E3-8935-5632-A403-CB7E7FA26CB0	*EXPLOIT*
+|     	EC73033B-7726-59C3-828B-D82BBB955DB9	10.0	https://vulners.com/githubexploit/EC73033B-7726-59C3-828B-D82BBB955DB9	*EXPLOIT*
+|     	E9B0AEBB-5138-50BF-8922-2D87E3C046DD	10.0	https://vulners.com/githubexploit/E9B0AEBB-5138-50BF-8922-2D87E3C046DD	*EXPLOIT*
+|     	E4CD28CF-8CC0-5141-8D60-957478E09F3E	10.0	https://vulners.com/githubexploit/E4CD28CF-8CC0-5141-8D60-957478E09F3E	*EXPLOIT*
+|     	E356CCEC-7C81-5A77-8CE4-87DF4DB21897	10.0	https://vulners.com/githubexploit/E356CCEC-7C81-5A77-8CE4-87DF4DB21897	*EXPLOIT*
+|     	E18DC52F-BD41-565D-A6B8-F138B53B52BB	10.0	https://vulners.com/githubexploit/E18DC52F-BD41-565D-A6B8-F138B53B52BB	*EXPLOIT*
+|     	E0B0D234-BCD0-55A6-BF06-75F268F792F8	10.0	https://vulners.com/githubexploit/E0B0D234-BCD0-55A6-BF06-75F268F792F8	*EXPLOIT*
+|     	DFC7EA5F-6E41-5134-8114-6BC1BFDE26E1	10.0	https://vulners.com/githubexploit/DFC7EA5F-6E41-5134-8114-6BC1BFDE26E1	*EXPLOIT*
+|     	DD98E849-0156-52FB-B80C-F277A7BA6409	10.0	https://vulners.com/githubexploit/DD98E849-0156-52FB-B80C-F277A7BA6409	*EXPLOIT*
+|     	DC8CF54B-5E0D-55F4-B5C1-920406A0FF9F	10.0	https://vulners.com/githubexploit/DC8CF54B-5E0D-55F4-B5C1-920406A0FF9F	*EXPLOIT*
+|     	D0DBA05F-750F-5F9B-9C69-65E8FA6977D5	10.0	https://vulners.com/githubexploit/D0DBA05F-750F-5F9B-9C69-65E8FA6977D5	*EXPLOIT*
+|     	CVE-2011-2523	10.0	https://vulners.com/cve/CVE-2011-2523
+|     	CNVD-2020-46837	10.0	https://vulners.com/cnvd/CNVD-2020-46837
+|     	CC3F6C15-182F-53F6-A5CC-812D37F1F047	10.0	https://vulners.com/githubexploit/CC3F6C15-182F-53F6-A5CC-812D37F1F047	*EXPLOIT*
+|     	BEE67BEA-45C2-50C0-88F3-9A2E7CC2DECE	10.0	https://vulners.com/githubexploit/BEE67BEA-45C2-50C0-88F3-9A2E7CC2DECE	*EXPLOIT*
+|     	BE7242B8-8532-5C72-858F-8F11F2C17769	10.0	https://vulners.com/githubexploit/BE7242B8-8532-5C72-858F-8F11F2C17769	*EXPLOIT*
+|     	BB67F3D7-C496-547F-8396-3F2F10003287	10.0	https://vulners.com/githubexploit/BB67F3D7-C496-547F-8396-3F2F10003287	*EXPLOIT*
+|     	AA77CB7E-5411-5787-AC3A-610877EAEADA	10.0	https://vulners.com/githubexploit/AA77CB7E-5411-5787-AC3A-610877EAEADA	*EXPLOIT*
+|     	A7A90EE8-8AB4-5A6C-B232-E81EB21F6397	10.0	https://vulners.com/githubexploit/A7A90EE8-8AB4-5A6C-B232-E81EB21F6397	*EXPLOIT*
+|     	A41BDBAB-C86F-56F2-B9E8-709503C4D553	10.0	https://vulners.com/githubexploit/A41BDBAB-C86F-56F2-B9E8-709503C4D553	*EXPLOIT*
+|     	A41B5EAD-1A4C-56A6-97C6-1C58A1CF1E3B	10.0	https://vulners.com/githubexploit/A41B5EAD-1A4C-56A6-97C6-1C58A1CF1E3B	*EXPLOIT*
+|     	A1C19C13-24E6-5B1A-8A0E-51ED671BE70B	10.0	https://vulners.com/githubexploit/A1C19C13-24E6-5B1A-8A0E-51ED671BE70B	*EXPLOIT*
+|     	9B4BA341-1CBF-59D6-AA40-33596997F23B	10.0	https://vulners.com/githubexploit/9B4BA341-1CBF-59D6-AA40-33596997F23B	*EXPLOIT*
+|     	956CFB3C-6A3C-5E2A-8DE5-EAF8D3433350	10.0	https://vulners.com/githubexploit/956CFB3C-6A3C-5E2A-8DE5-EAF8D3433350	*EXPLOIT*
+|     	9150DFCF-4BDD-5D2E-B527-5E5AC292A4A9	10.0	https://vulners.com/githubexploit/9150DFCF-4BDD-5D2E-B527-5E5AC292A4A9	*EXPLOIT*
+|     	885D9854-A37F-5A73-9F90-EE3F205DE5B0	10.0	https://vulners.com/githubexploit/885D9854-A37F-5A73-9F90-EE3F205DE5B0	*EXPLOIT*
+|     	88054789-E1E3-5DA3-86E4-387A3D4ACCA8	10.0	https://vulners.com/githubexploit/88054789-E1E3-5DA3-86E4-387A3D4ACCA8	*EXPLOIT*
+|     	857338C3-877C-59EE-8B4C-3B4770624860	10.0	https://vulners.com/githubexploit/857338C3-877C-59EE-8B4C-3B4770624860	*EXPLOIT*
+|     	817CD8FE-87C4-5FE8-B9B2-8CC64333A3F3	10.0	https://vulners.com/githubexploit/817CD8FE-87C4-5FE8-B9B2-8CC64333A3F3	*EXPLOIT*
+|     	7A4C1693-6850-5FA3-8BA5-EC3B7027B822	10.0	https://vulners.com/githubexploit/7A4C1693-6850-5FA3-8BA5-EC3B7027B822	*EXPLOIT*
+|     	71E104C4-8A9B-556B-AB36-EBC205678DEF	10.0	https://vulners.com/githubexploit/71E104C4-8A9B-556B-AB36-EBC205678DEF	*EXPLOIT*
+|     	640E6781-DC00-5CC2-88A5-C12AFFCA478B	10.0	https://vulners.com/githubexploit/640E6781-DC00-5CC2-88A5-C12AFFCA478B	*EXPLOIT*
+|     	63A5C9A7-C241-5E83-9EE6-ABAB44BDD270	10.0	https://vulners.com/githubexploit/63A5C9A7-C241-5E83-9EE6-ABAB44BDD270	*EXPLOIT*
+|     	5F4BCEDE-77DF-5D54-851A-0AE8B76458D9	10.0	https://vulners.com/githubexploit/5F4BCEDE-77DF-5D54-851A-0AE8B76458D9	*EXPLOIT*
+|     	5F0CAFAF-8FE6-54B0-9162-3EEB8D090060	10.0	https://vulners.com/githubexploit/5F0CAFAF-8FE6-54B0-9162-3EEB8D090060	*EXPLOIT*
+|     	59BAFDCD-5027-5C82-BC59-FC7625DD81DB	10.0	https://vulners.com/githubexploit/59BAFDCD-5027-5C82-BC59-FC7625DD81DB	*EXPLOIT*
+|     	578A4185-29DB-5E4B-9A4B-3C01D25EB897	10.0	https://vulners.com/githubexploit/578A4185-29DB-5E4B-9A4B-3C01D25EB897	*EXPLOIT*
+|     	50C3B4DA-43FD-5156-819F-AAD27A9A686C	10.0	https://vulners.com/githubexploit/50C3B4DA-43FD-5156-819F-AAD27A9A686C	*EXPLOIT*
+|     	50580586-73C4-5097-81CA-546D6591DF44	10.0	https://vulners.com/githubexploit/50580586-73C4-5097-81CA-546D6591DF44	*EXPLOIT*
+|     	500C71C1-81B3-56F4-B19B-1525F11832F1	10.0	https://vulners.com/githubexploit/500C71C1-81B3-56F4-B19B-1525F11832F1	*EXPLOIT*
+|     	4D01A3A1-75C7-5730-8C5D-B2EC1F56532F	10.0	https://vulners.com/githubexploit/4D01A3A1-75C7-5730-8C5D-B2EC1F56532F	*EXPLOIT*
+|     	3F9AE9C9-79C5-5137-94CB-7BC8310E5EF6	10.0	https://vulners.com/githubexploit/3F9AE9C9-79C5-5137-94CB-7BC8310E5EF6	*EXPLOIT*
+|     	3DBFA43E-90E2-55C3-9E1E-B8AE8D229048	10.0	https://vulners.com/githubexploit/3DBFA43E-90E2-55C3-9E1E-B8AE8D229048	*EXPLOIT*
+|     	3DAD42F4-FE5A-5370-94A9-1E1E44531257	10.0	https://vulners.com/githubexploit/3DAD42F4-FE5A-5370-94A9-1E1E44531257	*EXPLOIT*
+|     	344AF37C-35F5-5A70-83E4-B89507233DC0	10.0	https://vulners.com/githubexploit/344AF37C-35F5-5A70-83E4-B89507233DC0	*EXPLOIT*
+|     	331E4D06-8B3F-5948-8893-E2C1B7E29137	10.0	https://vulners.com/githubexploit/331E4D06-8B3F-5948-8893-E2C1B7E29137	*EXPLOIT*
+|     	322DD1ED-D331-573E-9AAC-5B6BEC2095F9	10.0	https://vulners.com/githubexploit/322DD1ED-D331-573E-9AAC-5B6BEC2095F9	*EXPLOIT*
+|     	2BCEB7A1-C5BC-5E9A-9B74-866B897EE5E9	10.0	https://vulners.com/githubexploit/2BCEB7A1-C5BC-5E9A-9B74-866B897EE5E9	*EXPLOIT*
+|     	260BB20D-7E01-5A22-AD21-20F63E8EC7CE	10.0	https://vulners.com/githubexploit/260BB20D-7E01-5A22-AD21-20F63E8EC7CE	*EXPLOIT*
+|     	23DBF7D8-DD32-5D15-8D18-0CF069745409	10.0	https://vulners.com/githubexploit/23DBF7D8-DD32-5D15-8D18-0CF069745409	*EXPLOIT*
+|     	23662399-ED52-555A-8E58-815FA4B5C0E5	10.0	https://vulners.com/githubexploit/23662399-ED52-555A-8E58-815FA4B5C0E5	*EXPLOIT*
+|     	21CCA299-B7FE-5227-973A-048FF9CD446B	10.0	https://vulners.com/githubexploit/21CCA299-B7FE-5227-973A-048FF9CD446B	*EXPLOIT*
+|     	1FA24C6E-2C84-566E-81D6-2C3643042BFB	10.0	https://vulners.com/githubexploit/1FA24C6E-2C84-566E-81D6-2C3643042BFB	*EXPLOIT*
+|     	1EDC679F-7AC2-5009-9226-88E54CEAC39E	10.0	https://vulners.com/githubexploit/1EDC679F-7AC2-5009-9226-88E54CEAC39E	*EXPLOIT*
+|     	1D2F15C4-7EC3-59CA-ACD1-FDBFEFE00A2D	10.0	https://vulners.com/githubexploit/1D2F15C4-7EC3-59CA-ACD1-FDBFEFE00A2D	*EXPLOIT*
+|     	188EC5B5-E2B3-587B-AD7C-4B0D2ECE55B0	10.0	https://vulners.com/githubexploit/188EC5B5-E2B3-587B-AD7C-4B0D2ECE55B0	*EXPLOIT*
+|     	1091C34A-3EF3-5ADA-8F1A-FD4F36D96A99	10.0	https://vulners.com/githubexploit/1091C34A-3EF3-5ADA-8F1A-FD4F36D96A99	*EXPLOIT*
+|     	0CC261B6-9B5B-5867-A6D9-7DADD3BDE9C7	10.0	https://vulners.com/githubexploit/0CC261B6-9B5B-5867-A6D9-7DADD3BDE9C7	*EXPLOIT*
+|     	09B89183-FE26-5690-A12C-7BEC34B1AAE4	10.0	https://vulners.com/githubexploit/09B89183-FE26-5690-A12C-7BEC34B1AAE4	*EXPLOIT*
+|     	06A631DB-ED13-5F15-9C5E-74187856CD84	10.0	https://vulners.com/githubexploit/06A631DB-ED13-5F15-9C5E-74187856CD84	*EXPLOIT*
+|     	01330BA9-9AFB-5AA8-A3E2-3AB2FE216993	10.0	https://vulners.com/githubexploit/01330BA9-9AFB-5AA8-A3E2-3AB2FE216993	*EXPLOIT*
+|     	1337DAY-ID-36095	9.8	https://vulners.com/zdt/1337DAY-ID-36095	*EXPLOIT*
+|_    	ABFFFF50-94F9-57BB-ABC9-A67B0B7CB91E	0.0	https://vulners.com/githubexploit/ABFFFF50-94F9-57BB-ABC9-A67B0B7CB91E	*EXPLOIT*
+| ftp-vsftpd-backdoor: 
+|   VULNERABLE:
+|   vsFTPd version 2.3.4 backdoor
+|     State: VULNERABLE (Exploitable)
+|     IDs:  CVE:CVE-2011-2523  BID:48539
+|       vsFTPd version 2.3.4 backdoor, this was reported on 2011-07-04.
+|     Disclosure date: 2011-07-03
+|     Exploit results:
+|       Shell command: id
+|       Results: uid=0(root) gid=0(root)
+|     References:
+|       http://scarybeastsecurity.blogspot.com/2011/07/alert-vsftpd-download-backdoored.html
+|       https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/unix/ftp/vsftpd_234_backdoor.rb
+|       https://www.securityfocus.com/bid/48539
+|_      https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2011-2523
+25/tcp   open  smtp        Postfix smtpd
+|_sslv2-drown: ERROR: Script execution failed (use -d to debug)
+| ssl-poodle: 
+|   VULNERABLE:
+|   SSL POODLE information leak
+|     State: VULNERABLE
+|     IDs:  CVE:CVE-2014-3566  BID:70574
+|           The SSL protocol 3.0, as used in OpenSSL through 1.0.1i and other
+|           products, uses nondeterministic CBC padding, which makes it easier
+|           for man-in-the-middle attackers to obtain cleartext data via a
+|           padding-oracle attack, aka the "POODLE" issue.
+|     Disclosure date: 2014-10-14
+|     Check results:
+|       TLS_RSA_WITH_AES_128_CBC_SHA
+|     References:
+|       https://www.openssl.org/~bodo/ssl-poodle.pdf
+|       https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2014-3566
+|       https://www.imperialviolet.org/2014/10/14/poodle.html
+|_      https://www.securityfocus.com/bid/70574
+| smtp-vuln-cve2010-4344: 
+|_  The SMTP server is not Exim: NOT VULNERABLE
+| ssl-dh-params: 
+|   VULNERABLE:
+|   Anonymous Diffie-Hellman Key Exchange MitM Vulnerability
+|     State: VULNERABLE
+|       Transport Layer Security (TLS) services that use anonymous
+|       Diffie-Hellman key exchange only provide protection against passive
+|       eavesdropping, and are vulnerable to active man-in-the-middle attacks
+|       which could completely compromise the confidentiality and integrity
+|       of any data exchanged over the resulting session.
+|     Check results:
+|       ANONYMOUS DH GROUP 1
+|             Cipher Suite: TLS_DH_anon_WITH_AES_256_CBC_SHA
+|             Modulus Type: Safe prime
+|             Modulus Source: postfix builtin
+|             Modulus Length: 1024
+|             Generator Length: 8
+|             Public Key Length: 1024
+|     References:
+|       https://www.ietf.org/rfc/rfc2246.txt
+|   
+|   Transport Layer Security (TLS) Protocol DHE_EXPORT Ciphers Downgrade MitM (Logjam)
+|     State: VULNERABLE
+|     IDs:  CVE:CVE-2015-4000  BID:74733
+|       The Transport Layer Security (TLS) protocol contains a flaw that is
+|       triggered when handling Diffie-Hellman key exchanges defined with
+|       the DHE_EXPORT cipher. This may allow a man-in-the-middle attacker
+|       to downgrade the security of a TLS session to 512-bit export-grade
+|       cryptography, which is significantly weaker, allowing the attacker
+|       to more easily break the encryption and monitor or tamper with
+|       the encrypted stream.
+|     Disclosure date: 2015-5-19
+|     Check results:
+|       EXPORT-GRADE DH GROUP 1
+|             Cipher Suite: TLS_DHE_RSA_EXPORT_WITH_DES40_CBC_SHA
+|             Modulus Type: Safe prime
+|             Modulus Source: Unknown/Custom-generated
+|             Modulus Length: 512
+|             Generator Length: 8
+|             Public Key Length: 512
+|     References:
+|       https://weakdh.org
+|       https://www.securityfocus.com/bid/74733
+|       https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2015-4000
+|   
+|   Diffie-Hellman Key Exchange Insufficient Group Strength
+|     State: VULNERABLE
+|       Transport Layer Security (TLS) services that use Diffie-Hellman groups
+|       of insufficient strength, especially those using one of a few commonly
+|       shared groups, may be susceptible to passive eavesdropping attacks.
+|     Check results:
+|       WEAK DH GROUP 1
+|             Cipher Suite: TLS_DHE_RSA_WITH_DES_CBC_SHA
+|             Modulus Type: Safe prime
+|             Modulus Source: postfix builtin
+|             Modulus Length: 1024
+|             Generator Length: 8
+|             Public Key Length: 1024
+|     References:
+|_      https://weakdh.org
+80/tcp   open  http        Apache httpd 2.2.8 ((Ubuntu) DAV/2)
+|_http-trace: TRACE is enabled
+| vulners: 
+|   cpe:/a:apache:http_server:2.2.8: 
+|     	SSV:69341	10.0	https://vulners.com/seebug/SSV:69341	*EXPLOIT*
+|     	SSV:19282	10.0	https://vulners.com/seebug/SSV:19282	*EXPLOIT*
+|     	SSV:19236	10.0	https://vulners.com/seebug/SSV:19236	*EXPLOIT*
+|     	PACKETSTORM:86964	10.0	https://vulners.com/packetstorm/PACKETSTORM:86964	*EXPLOIT*
+|     	PACKETSTORM:180533	10.0	https://vulners.com/packetstorm/PACKETSTORM:180533	*EXPLOIT*
+|     	MSF:AUXILIARY-DOS-HTTP-APACHE_MOD_ISAPI-	10.0	https://vulners.com/metasploit/MSF:AUXILIARY-DOS-HTTP-APACHE_MOD_ISAPI-	*EXPLOIT*
+|     	HTTPD:E74B6F3660D13C4DD05DF3A83EA61631	10.0	https://vulners.com/httpd/HTTPD:E74B6F3660D13C4DD05DF3A83EA61631
+|     	HTTPD:81180E4E634CDECC9784146016B4A949	10.0	https://vulners.com/httpd/HTTPD:81180E4E634CDECC9784146016B4A949
+|     	EXPLOITPACK:30ED468EC8BD5B71B2CB93825A852B80	10.0	https://vulners.com/exploitpack/EXPLOITPACK:30ED468EC8BD5B71B2CB93825A852B80	*EXPLOIT*
+|     	EDB-ID:14288	10.0	https://vulners.com/exploitdb/EDB-ID:14288	*EXPLOIT*
+|     	EDB-ID:11650	10.0	https://vulners.com/exploitdb/EDB-ID:11650	*EXPLOIT*
+|     	CVE-2010-0425	10.0	https://vulners.com/cve/CVE-2010-0425
+|     	A41BDBAB-C86F-56F2-B9E8-709503C4D553	10.0	https://vulners.com/githubexploit/A41BDBAB-C86F-56F2-B9E8-709503C4D553	*EXPLOIT*
+|     	3E6BA608-776F-5B1F-9BA5-589CD2A5A351	10.0	https://vulners.com/gitee/3E6BA608-776F-5B1F-9BA5-589CD2A5A351	*EXPLOIT*
+|     	SSV:67231	9.8	https://vulners.com/seebug/SSV:67231	*EXPLOIT*
+|     	PACKETSTORM:171631	9.8	https://vulners.com/packetstorm/PACKETSTORM:171631	*EXPLOIT*
+|     	HTTPD:E69E9574251973D5AF93FA9D04997FC1	9.8	https://vulners.com/httpd/HTTPD:E69E9574251973D5AF93FA9D04997FC1
+|     	HTTPD:E162D3AE025639FEE2A89D5AF40ABF2F	9.8	https://vulners.com/httpd/HTTPD:E162D3AE025639FEE2A89D5AF40ABF2F
+|     	HTTPD:C072933AA965A86DA3E2C9172FFC1569	9.8	https://vulners.com/httpd/HTTPD:C072933AA965A86DA3E2C9172FFC1569
+|     	HTTPD:A1BBCE110E077FFBF4469D4F06DB9293	9.8	https://vulners.com/httpd/HTTPD:A1BBCE110E077FFBF4469D4F06DB9293
+|     	HTTPD:A09F9CEBE0B7C39EDA0480FEAEF4FE9D	9.8	https://vulners.com/httpd/HTTPD:A09F9CEBE0B7C39EDA0480FEAEF4FE9D
+|     	HTTPD:9F5406E0F4A0B007A0A4C9C92EF9813B	9.8	https://vulners.com/httpd/HTTPD:9F5406E0F4A0B007A0A4C9C92EF9813B
+|     	HTTPD:9BCBE3C14201AFC4B0F36F15CB40C0F8	9.8	https://vulners.com/httpd/HTTPD:9BCBE3C14201AFC4B0F36F15CB40C0F8
+|     	HTTPD:2BE0032A6ABE7CC52906DBAAFE0E448E	9.8	https://vulners.com/httpd/HTTPD:2BE0032A6ABE7CC52906DBAAFE0E448E
+|     	EDB-ID:51193	9.8	https://vulners.com/exploitdb/EDB-ID:51193	*EXPLOIT*
+|     	EDB-ID:10579	9.8	https://vulners.com/exploitdb/EDB-ID:10579	*EXPLOIT*
+|     	EDB-ID:10071	9.8	https://vulners.com/exploitdb/EDB-ID:10071	*EXPLOIT*
+|     	ECC3E825-EE29-59D3-BE28-1B30DB15940E	9.8	https://vulners.com/githubexploit/ECC3E825-EE29-59D3-BE28-1B30DB15940E	*EXPLOIT*
+|     	D5084D51-C8DF-5CBA-BC26-ACF2E33F8E52	9.8	https://vulners.com/githubexploit/D5084D51-C8DF-5CBA-BC26-ACF2E33F8E52	*EXPLOIT*
+|     	CVE-2026-28780	9.8	https://vulners.com/cve/CVE-2026-28780
+|     	CVE-2024-38476	9.8	https://vulners.com/cve/CVE-2024-38476
+|     	CVE-2022-31813	9.8	https://vulners.com/cve/CVE-2022-31813
+|     	CVE-2022-22720	9.8	https://vulners.com/cve/CVE-2022-22720
+|     	CVE-2021-44790	9.8	https://vulners.com/cve/CVE-2021-44790
+|     	CVE-2021-39275	9.8	https://vulners.com/cve/CVE-2021-39275
+|     	CVE-2018-1312	9.8	https://vulners.com/cve/CVE-2018-1312
+|     	CVE-2017-7679	9.8	https://vulners.com/cve/CVE-2017-7679
+|     	CVE-2017-3169	9.8	https://vulners.com/cve/CVE-2017-3169
+|     	CVE-2017-3167	9.8	https://vulners.com/cve/CVE-2017-3167
+|     	CVE-2009-3555	9.8	https://vulners.com/cve/CVE-2009-3555
+|     	CNVD-2022-51061	9.8	https://vulners.com/cnvd/CNVD-2022-51061
+|     	CNVD-2022-03225	9.8	https://vulners.com/cnvd/CNVD-2022-03225
+|     	CNVD-2021-102386	9.8	https://vulners.com/cnvd/CNVD-2021-102386
+|     	B6297446-2DDD-52BA-B508-29A748A5D2CC	9.8	https://vulners.com/githubexploit/B6297446-2DDD-52BA-B508-29A748A5D2CC	*EXPLOIT*
+|     	A8E17CED-DB4F-5C45-A53C-B855BE32362A	9.8	https://vulners.com/githubexploit/A8E17CED-DB4F-5C45-A53C-B855BE32362A	*EXPLOIT*
+|     	8E87BD16-50BA-5CA2-9911-D892DAC57FF1	9.8	https://vulners.com/githubexploit/8E87BD16-50BA-5CA2-9911-D892DAC57FF1	*EXPLOIT*
+|     	4ED5D293-F793-5580-8248-5C13E58A1C21	9.8	https://vulners.com/githubexploit/4ED5D293-F793-5580-8248-5C13E58A1C21	*EXPLOIT*
+|     	4DFF7163-45F2-5F1B-8C53-0A2457A04735	9.8	https://vulners.com/githubexploit/4DFF7163-45F2-5F1B-8C53-0A2457A04735	*EXPLOIT*
+|     	1337DAY-ID-38427	9.8	https://vulners.com/zdt/1337DAY-ID-38427	*EXPLOIT*
+|     	0DB60346-03B6-5FEE-93D7-FF5757D225AA	9.8	https://vulners.com/gitee/0DB60346-03B6-5FEE-93D7-FF5757D225AA	*EXPLOIT*
+|     	MEND:CVE-2025-49812	9.1	https://vulners.com/mend/MEND:CVE-2025-49812
+|     	HTTPD:509B04B8CC51879DD0A561AC4FDBE0A6	9.1	https://vulners.com/httpd/HTTPD:509B04B8CC51879DD0A561AC4FDBE0A6
+|     	HTTPD:459EB8D98503A2460C9445C5B224979E	9.1	https://vulners.com/httpd/HTTPD:459EB8D98503A2460C9445C5B224979E
+|     	HTTPD:2C227652EE0B3B961706AAFCACA3D1E1	9.1	https://vulners.com/httpd/HTTPD:2C227652EE0B3B961706AAFCACA3D1E1
+|     	FD2EE3A5-BAEA-5845-BA35-E6889992214F	9.1	https://vulners.com/githubexploit/FD2EE3A5-BAEA-5845-BA35-E6889992214F	*EXPLOIT*
+|     	FBC8A8BE-F00A-5B6D-832E-F99A72E7A3F7	9.1	https://vulners.com/githubexploit/FBC8A8BE-F00A-5B6D-832E-F99A72E7A3F7	*EXPLOIT*
+|     	E606D7F4-5FA2-5907-B30E-367D6FFECD89	9.1	https://vulners.com/githubexploit/E606D7F4-5FA2-5907-B30E-367D6FFECD89	*EXPLOIT*
+|     	D8A19443-2A37-5592-8955-F614504AAF45	9.1	https://vulners.com/githubexploit/D8A19443-2A37-5592-8955-F614504AAF45	*EXPLOIT*
+|     	CVE-2026-89282	9.1	https://vulners.com/cve/CVE-2026-89282
+|     	CVE-2026-42535	9.1	https://vulners.com/cve/CVE-2026-42535
+|     	CVE-2024-40898	9.1	https://vulners.com/cve/CVE-2024-40898
+|     	CVE-2022-28615	9.1	https://vulners.com/cve/CVE-2022-28615
+|     	CVE-2022-22721	9.1	https://vulners.com/cve/CVE-2022-22721
+|     	CVE-2017-9788	9.1	https://vulners.com/cve/CVE-2017-9788
+|     	CNVD-2022-51060	9.1	https://vulners.com/cnvd/CNVD-2022-51060
+|     	CNVD-2022-41638	9.1	https://vulners.com/cnvd/CNVD-2022-41638
+|     	B5E74010-A082-5ECE-AB37-623A5B33FE7D	9.1	https://vulners.com/githubexploit/B5E74010-A082-5ECE-AB37-623A5B33FE7D	*EXPLOIT*
+|     	704E98B8-3443-5ACE-B86E-C5DB7C712E71	9.1	https://vulners.com/githubexploit/704E98B8-3443-5ACE-B86E-C5DB7C712E71	*EXPLOIT*
+|     	HTTPD:1B3D546A8500818AAC5B1359FE11A7E4	9.0	https://vulners.com/httpd/HTTPD:1B3D546A8500818AAC5B1359FE11A7E4
+|     	CVE-2021-40438	9.0	https://vulners.com/cve/CVE-2021-40438
+|     	CNVD-2022-03224	9.0	https://vulners.com/cnvd/CNVD-2022-03224
+|     	C6B394E3-716E-58A8-A358-9E31F39A8335	9.0	https://vulners.com/githubexploit/C6B394E3-716E-58A8-A358-9E31F39A8335	*EXPLOIT*
+|     	AE3EF1CC-A0C3-5CB7-A6EF-4DAAAFA59C8C	9.0	https://vulners.com/githubexploit/AE3EF1CC-A0C3-5CB7-A6EF-4DAAAFA59C8C	*EXPLOIT*
+|     	9D9B3F4D-6B5C-5377-BE39-F1C432C9E457	9.0	https://vulners.com/githubexploit/9D9B3F4D-6B5C-5377-BE39-F1C432C9E457	*EXPLOIT*
+|     	8AFB43C5-ABD4-52AD-BB19-24D7884FF2A2	9.0	https://vulners.com/githubexploit/8AFB43C5-ABD4-52AD-BB19-24D7884FF2A2	*EXPLOIT*
+|     	7F48C6CF-47B2-5AF9-B6FD-1735FB2A95B2	9.0	https://vulners.com/githubexploit/7F48C6CF-47B2-5AF9-B6FD-1735FB2A95B2	*EXPLOIT*
+|     	36618CA8-9316-59CA-B748-82F15F407C4F	9.0	https://vulners.com/githubexploit/36618CA8-9316-59CA-B748-82F15F407C4F	*EXPLOIT*
+|     	CVE-2026-93546	8.8	https://vulners.com/cve/CVE-2026-93546
+|     	CVE-2026-24072	8.8	https://vulners.com/cve/CVE-2026-24072
+|     	40379BCA-07F4-5401-B618-4640793D350D	8.8	https://vulners.com/githubexploit/40379BCA-07F4-5401-B618-4640793D350D	*EXPLOIT*
+|     	MEND:CVE-2025-59775	8.7	https://vulners.com/mend/MEND:CVE-2025-59775
+|     	MEND:CVE-2025-58098	8.7	https://vulners.com/mend/MEND:CVE-2025-58098
+|     	MEND:CVE-2024-47252	8.7	https://vulners.com/mend/MEND:CVE-2024-47252
+|     	MEND:CVE-2024-43204	8.7	https://vulners.com/mend/MEND:CVE-2024-43204
+|     	MEND:CVE-2024-42516	8.7	https://vulners.com/mend/MEND:CVE-2024-42516
+|     	CVE-2026-89281	8.4	https://vulners.com/cve/CVE-2026-89281
+|     	CVE-2025-58098	8.3	https://vulners.com/cve/CVE-2025-58098
+|     	CNVD-2021-102387	8.2	https://vulners.com/cnvd/CNVD-2021-102387
+|     	B0A9E5E8-7CCC-5984-9922-A89F11D6BF38	8.2	https://vulners.com/githubexploit/B0A9E5E8-7CCC-5984-9922-A89F11D6BF38	*EXPLOIT*
+|     	HTTPD:30E0EE442FF4843665FED4FBCA25406A	8.1	https://vulners.com/httpd/HTTPD:30E0EE442FF4843665FED4FBCA25406A
+|     	CVE-2016-5387	8.1	https://vulners.com/cve/CVE-2016-5387
+|     	CNVD-2016-04948	8.1	https://vulners.com/cnvd/CNVD-2016-04948
+|     	SSV:79267	7.8	https://vulners.com/seebug/SSV:79267	*EXPLOIT*
+|     	SSV:72403	7.8	https://vulners.com/seebug/SSV:72403	*EXPLOIT*
+|     	SSV:26043	7.8	https://vulners.com/seebug/SSV:26043	*EXPLOIT*
+|     	SSV:20899	7.8	https://vulners.com/seebug/SSV:20899	*EXPLOIT*
+|     	SSV:11569	7.8	https://vulners.com/seebug/SSV:11569	*EXPLOIT*
+|     	PACKETSTORM:180517	7.8	https://vulners.com/packetstorm/PACKETSTORM:180517	*EXPLOIT*
+|     	PACKETSTORM:126851	7.8	https://vulners.com/packetstorm/PACKETSTORM:126851	*EXPLOIT*
+|     	PACKETSTORM:123527	7.8	https://vulners.com/packetstorm/PACKETSTORM:123527	*EXPLOIT*
+|     	PACKETSTORM:122962	7.8	https://vulners.com/packetstorm/PACKETSTORM:122962	*EXPLOIT*
+|     	MSF:AUXILIARY-DOS-HTTP-APACHE_RANGE_DOS-	7.8	https://vulners.com/metasploit/MSF:AUXILIARY-DOS-HTTP-APACHE_RANGE_DOS-	*EXPLOIT*
+|     	HTTPD:556E7FA885F1BEDB6E3D9AAB5665198F	7.8	https://vulners.com/httpd/HTTPD:556E7FA885F1BEDB6E3D9AAB5665198F
+|     	EXPLOITPACK:186B5FCF5C57B52642E62C06BABC6F83	7.8	https://vulners.com/exploitpack/EXPLOITPACK:186B5FCF5C57B52642E62C06BABC6F83	*EXPLOIT*
+|     	EDB-ID:18221	7.8	https://vulners.com/exploitdb/EDB-ID:18221	*EXPLOIT*
+|     	EDB-ID:17696	7.8	https://vulners.com/exploitdb/EDB-ID:17696	*EXPLOIT*
+|     	CVE-2011-3192	7.8	https://vulners.com/cve/CVE-2011-3192
+|     	C76F17FD-A21F-5E67-97D8-51A53B9594C1	7.8	https://vulners.com/githubexploit/C76F17FD-A21F-5E67-97D8-51A53B9594C1	*EXPLOIT*
+|     	4F94F3CE-6A41-5E04-A51B-4D22ED6CF210	7.8	https://vulners.com/githubexploit/4F94F3CE-6A41-5E04-A51B-4D22ED6CF210	*EXPLOIT*
+|     	1337DAY-ID-21170	7.8	https://vulners.com/zdt/1337DAY-ID-21170	*EXPLOIT*
+|     	SSV:12673	7.5	https://vulners.com/seebug/SSV:12673	*EXPLOIT*
+|     	PACKETSTORM:181038	7.5	https://vulners.com/packetstorm/PACKETSTORM:181038	*EXPLOIT*
+|     	MSF:AUXILIARY-SCANNER-HTTP-APACHE_OPTIONSBLEED-	7.5	https://vulners.com/metasploit/MSF:AUXILIARY-SCANNER-HTTP-APACHE_OPTIONSBLEED-	*EXPLOIT*
+|     	KS:SCANNER-HTTP-CVE_2017_9798_DETECT	7.5	https://vulners.com/kittysploit/KS:SCANNER-HTTP-CVE_2017_9798_DETECT	*EXPLOIT*
+|     	HTTPD:F1CFBC9B54DFAD0499179863D36830BB	7.5	https://vulners.com/httpd/HTTPD:F1CFBC9B54DFAD0499179863D36830BB
+|     	HTTPD:C317C7138B4A8BBD54A901D6DDDCB837	7.5	https://vulners.com/httpd/HTTPD:C317C7138B4A8BBD54A901D6DDDCB837
+|     	HTTPD:C1F57FDC580B58497A5EC5B7D3749F2F	7.5	https://vulners.com/httpd/HTTPD:C1F57FDC580B58497A5EC5B7D3749F2F
+|     	HTTPD:C0856723C0FBF5502E1378536B484C09	7.5	https://vulners.com/httpd/HTTPD:C0856723C0FBF5502E1378536B484C09
+|     	HTTPD:BEF84406F2FB3CB90F1C555BEFF774E2	7.5	https://vulners.com/httpd/HTTPD:BEF84406F2FB3CB90F1C555BEFF774E2
+|     	HTTPD:B1B0A31C4AD388CC6C575931414173E2	7.5	https://vulners.com/httpd/HTTPD:B1B0A31C4AD388CC6C575931414173E2
+|     	HTTPD:7DDAAFDB1FD8B2E7FD36ADABA5DB6DAA	7.5	https://vulners.com/httpd/HTTPD:7DDAAFDB1FD8B2E7FD36ADABA5DB6DAA
+|     	HTTPD:5E6BCDB2F7C53E4EDCE844709D930AF5	7.5	https://vulners.com/httpd/HTTPD:5E6BCDB2F7C53E4EDCE844709D930AF5
+|     	HTTPD:5227799CC4172DBFA895A4F581F74C11	7.5	https://vulners.com/httpd/HTTPD:5227799CC4172DBFA895A4F581F74C11
+|     	EDB-ID:8842	7.5	https://vulners.com/exploitdb/EDB-ID:8842	*EXPLOIT*
+|     	EDB-ID:42745	7.5	https://vulners.com/exploitdb/EDB-ID:42745	*EXPLOIT*
+|     	CVE-2026-34059	7.5	https://vulners.com/cve/CVE-2026-34059
+|     	CVE-2026-29169	7.5	https://vulners.com/cve/CVE-2026-29169
+|     	CVE-2023-31122	7.5	https://vulners.com/cve/CVE-2023-31122
+|     	CVE-2022-30556	7.5	https://vulners.com/cve/CVE-2022-30556
+|     	CVE-2022-29404	7.5	https://vulners.com/cve/CVE-2022-29404
+|     	CVE-2022-22719	7.5	https://vulners.com/cve/CVE-2022-22719
+|     	CVE-2021-34798	7.5	https://vulners.com/cve/CVE-2021-34798
+|     	CVE-2018-1333	7.5	https://vulners.com/cve/CVE-2018-1333
+|     	CVE-2018-1303	7.5	https://vulners.com/cve/CVE-2018-1303
+|     	CVE-2017-9798	7.5	https://vulners.com/cve/CVE-2017-9798
+|     	CVE-2017-15710	7.5	https://vulners.com/cve/CVE-2017-15710
+|     	CVE-2016-8743	7.5	https://vulners.com/cve/CVE-2016-8743
+|     	CVE-2009-2699	7.5	https://vulners.com/cve/CVE-2009-2699
+|     	CVE-2009-1955	7.5	https://vulners.com/cve/CVE-2009-1955
+|     	CVE-2006-20001	7.5	https://vulners.com/cve/CVE-2006-20001
+|     	CNVD-2025-30836	7.5	https://vulners.com/cnvd/CNVD-2025-30836
+|     	CNVD-2025-16614	7.5	https://vulners.com/cnvd/CNVD-2025-16614
+|     	CNVD-2024-20839	7.5	https://vulners.com/cnvd/CNVD-2024-20839
+|     	CNVD-2023-93320	7.5	https://vulners.com/cnvd/CNVD-2023-93320
+|     	CNVD-2023-80558	7.5	https://vulners.com/cnvd/CNVD-2023-80558
+|     	CNVD-2022-53584	7.5	https://vulners.com/cnvd/CNVD-2022-53584
+|     	CNVD-2022-41639	7.5	https://vulners.com/cnvd/CNVD-2022-41639
+|     	CNVD-2022-03223	7.5	https://vulners.com/cnvd/CNVD-2022-03223
+|     	CNVD-2019-41283	7.5	https://vulners.com/cnvd/CNVD-2019-41283
+|     	CNVD-2017-13906	7.5	https://vulners.com/cnvd/CNVD-2017-13906
+|     	CNVD-2016-13233	7.5	https://vulners.com/cnvd/CNVD-2016-13233
+|     	CNVD-2016-13232	7.5	https://vulners.com/cnvd/CNVD-2016-13232
+|     	CD6A79B3-8167-5CFD-9FCB-6986FDF0BE1A	7.5	https://vulners.com/githubexploit/CD6A79B3-8167-5CFD-9FCB-6986FDF0BE1A	*EXPLOIT*
+|     	A0F268C8-7319-5637-82F7-8DAF72D14629	7.5	https://vulners.com/githubexploit/A0F268C8-7319-5637-82F7-8DAF72D14629	*EXPLOIT*
+|     	857E0BF8-9A29-54C5-82EA-8D7C0798CAA6	7.5	https://vulners.com/githubexploit/857E0BF8-9A29-54C5-82EA-8D7C0798CAA6	*EXPLOIT*
+|     	45D138AD-BEC6-552A-91EA-8816914CA7F4	7.5	https://vulners.com/githubexploit/45D138AD-BEC6-552A-91EA-8816914CA7F4	*EXPLOIT*
+|     	CVE-2025-49812	7.4	https://vulners.com/cve/CVE-2025-49812
+|     	B4DBC08B-FD86-5033-9708-4924C993CEDA	7.4	https://vulners.com/githubexploit/B4DBC08B-FD86-5033-9708-4924C993CEDA	*EXPLOIT*
+|     	CVE-2023-38709	7.3	https://vulners.com/cve/CVE-2023-38709
+|     	CNVD-2024-36395	7.3	https://vulners.com/cnvd/CNVD-2024-36395
+|     	HTTPD:B44AEE5F83602723E751B3341D72C01D	7.1	https://vulners.com/httpd/HTTPD:B44AEE5F83602723E751B3341D72C01D
+|     	HTTPD:4D420BA542C9357A7F064936250DAEFF	7.1	https://vulners.com/httpd/HTTPD:4D420BA542C9357A7F064936250DAEFF
+|     	CVE-2009-1891	7.1	https://vulners.com/cve/CVE-2009-1891
+|     	CVE-2009-1890	7.1	https://vulners.com/cve/CVE-2009-1890
+|     	HTTPD:D4C114070B5E7C4AA3E92FF94A57C659	6.9	https://vulners.com/httpd/HTTPD:D4C114070B5E7C4AA3E92FF94A57C659
+|     	CVE-2012-0883	6.9	https://vulners.com/cve/CVE-2012-0883
+|     	PACKETSTORM:127546	6.8	https://vulners.com/packetstorm/PACKETSTORM:127546	*EXPLOIT*
+|     	HTTPD:0A13DEC03E87AF57C14487550B086B51	6.8	https://vulners.com/httpd/HTTPD:0A13DEC03E87AF57C14487550B086B51
+|     	EDB-ID:34133	6.8	https://vulners.com/exploitdb/EDB-ID:34133	*EXPLOIT*
+|     	CVE-2014-0226	6.8	https://vulners.com/cve/CVE-2014-0226
+|     	1337DAY-ID-22451	6.8	https://vulners.com/zdt/1337DAY-ID-22451	*EXPLOIT*
+|     	HTTPD:AFA6B3F6376C54842BAFBBF24C7F44C4	6.4	https://vulners.com/httpd/HTTPD:AFA6B3F6376C54842BAFBBF24C7F44C4
+|     	CVE-2009-1956	6.4	https://vulners.com/cve/CVE-2009-1956
+|     	KS:SCANNER-HTTP-CVE_2016_4975_DETECT	6.1	https://vulners.com/kittysploit/KS:SCANNER-HTTP-CVE_2016_4975_DETECT	*EXPLOIT*
+|     	HTTPD:3E4CF20C0CAD918E98C98926264946F2	6.1	https://vulners.com/httpd/HTTPD:3E4CF20C0CAD918E98C98926264946F2
+|     	CVE-2026-29170	6.1	https://vulners.com/cve/CVE-2026-29170
+|     	CVE-2016-4975	6.1	https://vulners.com/cve/CVE-2016-4975
+|     	CNVD-2018-15542	6.1	https://vulners.com/cnvd/CNVD-2018-15542
+|     	CVE-2018-1302	5.9	https://vulners.com/cve/CVE-2018-1302
+|     	CVE-2018-1301	5.9	https://vulners.com/cve/CVE-2018-1301
+|     	CNVD-2018-06536	5.9	https://vulners.com/cnvd/CNVD-2018-06536
+|     	CNVD-2018-06535	5.9	https://vulners.com/cnvd/CNVD-2018-06535
+|     	VULNERLAB:967	5.8	https://vulners.com/vulnerlab/VULNERLAB:967	*EXPLOIT*
+|     	SSV:18637	5.8	https://vulners.com/seebug/SSV:18637	*EXPLOIT*
+|     	SSV:12600	5.8	https://vulners.com/seebug/SSV:12600	*EXPLOIT*
+|     	PACKETSTORM:84112	5.8	https://vulners.com/packetstorm/PACKETSTORM:84112	*EXPLOIT*
+|     	EXPLOITPACK:8B4E7E8DAE5A13C8250C6C33307CD66C	5.8	https://vulners.com/exploitpack/EXPLOITPACK:8B4E7E8DAE5A13C8250C6C33307CD66C	*EXPLOIT*
+|     	CNVD-2025-30835	5.4	https://vulners.com/cnvd/CNVD-2025-30835
+|     	HTTPD:BAAB4065D254D64A717E8A5C847C7BCA	5.3	https://vulners.com/httpd/HTTPD:BAAB4065D254D64A717E8A5C847C7BCA
+|     	HTTPD:8806CE4EFAA6A567C7FAD62778B6A46F	5.3	https://vulners.com/httpd/HTTPD:8806CE4EFAA6A567C7FAD62778B6A46F
+|     	CVE-2026-34032	5.3	https://vulners.com/cve/CVE-2026-34032
+|     	CVE-2026-33857	5.3	https://vulners.com/cve/CVE-2026-33857
+|     	CVE-2022-37436	5.3	https://vulners.com/cve/CVE-2022-37436
+|     	CVE-2022-28614	5.3	https://vulners.com/cve/CVE-2022-28614
+|     	CVE-2022-28330	5.3	https://vulners.com/cve/CVE-2022-28330
+|     	CNVD-2023-30859	5.3	https://vulners.com/cnvd/CNVD-2023-30859
+|     	CNVD-2022-53582	5.3	https://vulners.com/cnvd/CNVD-2022-53582
+|     	CNVD-2022-51059	5.3	https://vulners.com/cnvd/CNVD-2022-51059
+|     	CNVD-2021-44766	5.3	https://vulners.com/cnvd/CNVD-2021-44766
+|     	CNVD-2020-46278	5.3	https://vulners.com/cnvd/CNVD-2020-46278
+|     	HTTPD:96CCBB8B74890DC94A45CD0955D35015	5.1	https://vulners.com/httpd/HTTPD:96CCBB8B74890DC94A45CD0955D35015
+|     	CVE-2013-1862	5.1	https://vulners.com/cve/CVE-2013-1862
+|     	SSV:96537	5.0	https://vulners.com/seebug/SSV:96537	*EXPLOIT*
+|     	SSV:20993	5.0	https://vulners.com/seebug/SSV:20993	*EXPLOIT*
+|     	SSV:20979	5.0	https://vulners.com/seebug/SSV:20979	*EXPLOIT*
+|     	SSV:20969	5.0	https://vulners.com/seebug/SSV:20969	*EXPLOIT*
+|     	PACKETSTORM:181059	5.0	https://vulners.com/packetstorm/PACKETSTORM:181059	*EXPLOIT*
+|     	PACKETSTORM:105672	5.0	https://vulners.com/packetstorm/PACKETSTORM:105672	*EXPLOIT*
+|     	PACKETSTORM:105591	5.0	https://vulners.com/packetstorm/PACKETSTORM:105591	*EXPLOIT*
+|     	MSF:AUXILIARY-SCANNER-HTTP-REWRITE_PROXY_BYPASS-	5.0	https://vulners.com/metasploit/MSF:AUXILIARY-SCANNER-HTTP-REWRITE_PROXY_BYPASS-	*EXPLOIT*
+|     	HTTPD:FF76CF8F03BE59B7AD0119034B0022DB	5.0	https://vulners.com/httpd/HTTPD:FF76CF8F03BE59B7AD0119034B0022DB
+|     	HTTPD:DD1BEF13C172D3E8CA5D3F3906101EC9	5.0	https://vulners.com/httpd/HTTPD:DD1BEF13C172D3E8CA5D3F3906101EC9
+|     	HTTPD:D1C855645E1630AE37C6F642C1D0F213	5.0	https://vulners.com/httpd/HTTPD:D1C855645E1630AE37C6F642C1D0F213
+|     	HTTPD:85C24937CF85C2E1DBF78F9954817A28	5.0	https://vulners.com/httpd/HTTPD:85C24937CF85C2E1DBF78F9954817A28
+|     	HTTPD:6D37F924288E2D149DC3C52135232B6E	5.0	https://vulners.com/httpd/HTTPD:6D37F924288E2D149DC3C52135232B6E
+|     	HTTPD:6CA43FB8E8332E715522C8A6C24EC31E	5.0	https://vulners.com/httpd/HTTPD:6CA43FB8E8332E715522C8A6C24EC31E
+|     	HTTPD:60BF8A7CCF62E24F92B3DCCA0E53F1F8	5.0	https://vulners.com/httpd/HTTPD:60BF8A7CCF62E24F92B3DCCA0E53F1F8
+|     	HTTPD:423307886E19F2012B809EEB1E9C6846	5.0	https://vulners.com/httpd/HTTPD:423307886E19F2012B809EEB1E9C6846
+|     	HTTPD:371AA87DEAE292D8E6ACC01309CA723A	5.0	https://vulners.com/httpd/HTTPD:371AA87DEAE292D8E6ACC01309CA723A
+|     	HTTPD:2E324CC4C6C61757E316E26EF4DCB945	5.0	https://vulners.com/httpd/HTTPD:2E324CC4C6C61757E316E26EF4DCB945
+|     	HTTPD:2C06F6E938AADE21D7C59CED65A985E6	5.0	https://vulners.com/httpd/HTTPD:2C06F6E938AADE21D7C59CED65A985E6
+|     	HTTPD:1DC50F4C723B9143E9713B27031C6043	5.0	https://vulners.com/httpd/HTTPD:1DC50F4C723B9143E9713B27031C6043
+|     	HTTPD:1069F9C369A2B2B1C4F8A1AC73589169	5.0	https://vulners.com/httpd/HTTPD:1069F9C369A2B2B1C4F8A1AC73589169
+|     	EXPLOITPACK:C8C256BE0BFF5FE1C0405CB0AA9C075D	5.0	https://vulners.com/exploitpack/EXPLOITPACK:C8C256BE0BFF5FE1C0405CB0AA9C075D	*EXPLOIT*
+|     	EXPLOITPACK:460143F0ACAE117DD79BD75EDFDA154B	5.0	https://vulners.com/exploitpack/EXPLOITPACK:460143F0ACAE117DD79BD75EDFDA154B	*EXPLOIT*
+|     	EDB-ID:17969	5.0	https://vulners.com/exploitdb/EDB-ID:17969	*EXPLOIT*
+|     	CVE-2015-3183	5.0	https://vulners.com/cve/CVE-2015-3183
+|     	CVE-2015-0228	5.0	https://vulners.com/cve/CVE-2015-0228
+|     	CVE-2014-0231	5.0	https://vulners.com/cve/CVE-2014-0231
+|     	CVE-2014-0098	5.0	https://vulners.com/cve/CVE-2014-0098
+|     	CVE-2013-6438	5.0	https://vulners.com/cve/CVE-2013-6438
+|     	CVE-2013-5704	5.0	https://vulners.com/cve/CVE-2013-5704
+|     	CVE-2011-3368	5.0	https://vulners.com/cve/CVE-2011-3368
+|     	CVE-2010-1623	5.0	https://vulners.com/cve/CVE-2010-1623
+|     	CVE-2010-1452	5.0	https://vulners.com/cve/CVE-2010-1452
+|     	CVE-2010-0408	5.0	https://vulners.com/cve/CVE-2010-0408
+|     	CVE-2009-3720	5.0	https://vulners.com/cve/CVE-2009-3720
+|     	CVE-2009-3560	5.0	https://vulners.com/cve/CVE-2009-3560
+|     	CVE-2009-3095	5.0	https://vulners.com/cve/CVE-2009-3095
+|     	CVE-2008-2364	5.0	https://vulners.com/cve/CVE-2008-2364
+|     	CVE-2007-6750	5.0	https://vulners.com/cve/CVE-2007-6750
+|     	CNVD-2015-01691	5.0	https://vulners.com/cnvd/CNVD-2015-01691
+|     	1337DAY-ID-28573	5.0	https://vulners.com/zdt/1337DAY-ID-28573	*EXPLOIT*
+|     	SSV:11668	4.9	https://vulners.com/seebug/SSV:11668	*EXPLOIT*
+|     	HTTPD:05AF7B1B11654BC6892C02003A12DE06	4.9	https://vulners.com/httpd/HTTPD:05AF7B1B11654BC6892C02003A12DE06
+|     	CVE-2009-1195	4.9	https://vulners.com/cve/CVE-2009-1195
+|     	EA6ADD14-D80B-5DC2-9991-1F9663E2D09F	4.8	https://vulners.com/githubexploit/EA6ADD14-D80B-5DC2-9991-1F9663E2D09F	*EXPLOIT*
+|     	CVE-2026-33006	4.8	https://vulners.com/cve/CVE-2026-33006
+|     	HTTPD:FB0DB72A0946D2AA25FA9FA21ADB2CE1	4.6	https://vulners.com/httpd/HTTPD:FB0DB72A0946D2AA25FA9FA21ADB2CE1
+|     	EDB-ID:41768	4.6	https://vulners.com/exploitdb/EDB-ID:41768	*EXPLOIT*
+|     	CVE-2012-0031	4.6	https://vulners.com/cve/CVE-2012-0031
+|     	1337DAY-ID-27465	4.6	https://vulners.com/zdt/1337DAY-ID-27465	*EXPLOIT*
+|     	HTTPD:6309ABD03BB1B29C82E941636515010E	4.4	https://vulners.com/httpd/HTTPD:6309ABD03BB1B29C82E941636515010E
+|     	EDB-ID:41769	4.4	https://vulners.com/exploitdb/EDB-ID:41769	*EXPLOIT*
+|     	CVE-2011-3607	4.4	https://vulners.com/cve/CVE-2011-3607
+|     	1337DAY-ID-27473	4.4	https://vulners.com/zdt/1337DAY-ID-27473	*EXPLOIT*
+|     	SSV:72547	4.3	https://vulners.com/seebug/SSV:72547	*EXPLOIT*
+|     	SSV:3804	4.3	https://vulners.com/seebug/SSV:3804	*EXPLOIT*
+|     	SSV:30094	4.3	https://vulners.com/seebug/SSV:30094	*EXPLOIT*
+|     	SSV:30056	4.3	https://vulners.com/seebug/SSV:30056	*EXPLOIT*
+|     	PACKETSTORM:109284	4.3	https://vulners.com/packetstorm/PACKETSTORM:109284	*EXPLOIT*
+|     	HTTPD:FD1CC7EACBC758C451BA5B8D25FCB6DD	4.3	https://vulners.com/httpd/HTTPD:FD1CC7EACBC758C451BA5B8D25FCB6DD
+|     	HTTPD:C730B9155CAC64B44A77E253B3135FE5	4.3	https://vulners.com/httpd/HTTPD:C730B9155CAC64B44A77E253B3135FE5
+|     	HTTPD:B90E2A3B47C473DD04F25ECBDA96D6CE	4.3	https://vulners.com/httpd/HTTPD:B90E2A3B47C473DD04F25ECBDA96D6CE
+|     	HTTPD:B07D6585013819446B5017BD7E358E6F	4.3	https://vulners.com/httpd/HTTPD:B07D6585013819446B5017BD7E358E6F
+|     	HTTPD:AC5C28237AB3E52EF4D366EB0CD6D4AF	4.3	https://vulners.com/httpd/HTTPD:AC5C28237AB3E52EF4D366EB0CD6D4AF
+|     	HTTPD:A49ADFA68FCEB939DA0E2BE13CA74CB9	4.3	https://vulners.com/httpd/HTTPD:A49ADFA68FCEB939DA0E2BE13CA74CB9
+|     	HTTPD:49F10A242AB057B651259425C3E680F4	4.3	https://vulners.com/httpd/HTTPD:49F10A242AB057B651259425C3E680F4
+|     	HTTPD:3D474EEBC8F5BC66AE37F523DD259829	4.3	https://vulners.com/httpd/HTTPD:3D474EEBC8F5BC66AE37F523DD259829
+|     	HTTPD:2A661E9492CCEF999508BD8503884E30	4.3	https://vulners.com/httpd/HTTPD:2A661E9492CCEF999508BD8503884E30
+|     	HTTPD:1E858A305C3DEA1B5E9A23EE1352B1B3	4.3	https://vulners.com/httpd/HTTPD:1E858A305C3DEA1B5E9A23EE1352B1B3
+|     	HTTPD:0F6B8D022A5D1C68540812E406264625	4.3	https://vulners.com/httpd/HTTPD:0F6B8D022A5D1C68540812E406264625
+|     	HTTPD:0D2952537BF45B77447EF90EAD31D8C9	4.3	https://vulners.com/httpd/HTTPD:0D2952537BF45B77447EF90EAD31D8C9
+|     	EXPLOITPACK:FDCB3D93694E48CD5EE27CE55D6801DE	4.3	https://vulners.com/exploitpack/EXPLOITPACK:FDCB3D93694E48CD5EE27CE55D6801DE	*EXPLOIT*
+|     	EDB-ID:36663	4.3	https://vulners.com/exploitdb/EDB-ID:36663	*EXPLOIT*
+|     	EDB-ID:36352	4.3	https://vulners.com/exploitdb/EDB-ID:36352	*EXPLOIT*
+|     	EDB-ID:35738	4.3	https://vulners.com/exploitdb/EDB-ID:35738	*EXPLOIT*
+|     	EDB-ID:31052	4.3	https://vulners.com/exploitdb/EDB-ID:31052	*EXPLOIT*
+|     	EDB-ID:18442	4.3	https://vulners.com/exploitdb/EDB-ID:18442	*EXPLOIT*
+|     	CVE-2026-42528	4.3	https://vulners.com/cve/CVE-2026-42528
+|     	CVE-2016-8612	4.3	https://vulners.com/cve/CVE-2016-8612
+|     	CVE-2014-0118	4.3	https://vulners.com/cve/CVE-2014-0118
+|     	CVE-2013-1896	4.3	https://vulners.com/cve/CVE-2013-1896
+|     	CVE-2012-4558	4.3	https://vulners.com/cve/CVE-2012-4558
+|     	CVE-2012-3499	4.3	https://vulners.com/cve/CVE-2012-3499
+|     	CVE-2012-0053	4.3	https://vulners.com/cve/CVE-2012-0053
+|     	CVE-2011-4317	4.3	https://vulners.com/cve/CVE-2011-4317
+|     	CVE-2011-3639	4.3	https://vulners.com/cve/CVE-2011-3639
+|     	CVE-2011-0419	4.3	https://vulners.com/cve/CVE-2011-0419
+|     	CVE-2010-0434	4.3	https://vulners.com/cve/CVE-2010-0434
+|     	CVE-2009-0023	4.3	https://vulners.com/cve/CVE-2009-0023
+|     	CVE-2008-2939	4.3	https://vulners.com/cve/CVE-2008-2939
+|     	CVE-2008-0455	4.3	https://vulners.com/cve/CVE-2008-0455
+|     	CVE-2007-6420	4.3	https://vulners.com/cve/CVE-2007-6420
+|     	67D5C133-2D28-56DF-B3FF-FA397606547D	4.3	https://vulners.com/gitee/67D5C133-2D28-56DF-B3FF-FA397606547D	*EXPLOIT*
+|     	HTTPD:AA860ED739944CC66DCA320985CEC190	2.6	https://vulners.com/httpd/HTTPD:AA860ED739944CC66DCA320985CEC190
+|     	HTTPD:A79620D4A49D1F0D9BE6A18FD0CA234C	2.6	https://vulners.com/httpd/HTTPD:A79620D4A49D1F0D9BE6A18FD0CA234C
+|     	CVE-2012-2687	2.6	https://vulners.com/cve/CVE-2012-2687
+|     	CVE-2009-3094	2.6	https://vulners.com/cve/CVE-2009-3094
+|     	CVE-2008-0456	2.6	https://vulners.com/cve/CVE-2008-0456
+|     	CVE-2011-4415	1.2	https://vulners.com/cve/CVE-2011-4415
+|     	GHSA-XM48-VPF9-PGMX	0.0	https://vulners.com/github/GHSA-XM48-VPF9-PGMX
+|     	1337DAY-ID-9602	0.0	https://vulners.com/zdt/1337DAY-ID-9602	*EXPLOIT*
+|     	1337DAY-ID-21346	0.0	https://vulners.com/zdt/1337DAY-ID-21346	*EXPLOIT*
+|     	1337DAY-ID-17257	0.0	https://vulners.com/zdt/1337DAY-ID-17257	*EXPLOIT*
+|     	1337DAY-ID-16843	0.0	https://vulners.com/zdt/1337DAY-ID-16843	*EXPLOIT*
+|     	1337DAY-ID-13268	0.0	https://vulners.com/zdt/1337DAY-ID-13268	*EXPLOIT*
+|_    	1337DAY-ID-11185	0.0	https://vulners.com/zdt/1337DAY-ID-11185	*EXPLOIT*
+| http-enum: 
+|   /tikiwiki/: Tikiwiki
+|   /test/: Test page
+|   /phpinfo.php: Possible information file
+|   /phpMyAdmin/: phpMyAdmin
+|   /doc/: Potentially interesting directory w/ listing on 'apache/2.2.8 (ubuntu) dav/2'
+|   /icons/: Potentially interesting folder w/ directory listing
+|_  /index/: Potentially interesting folder
+|_http-dombased-xss: Couldn't find any DOM based XSS.
+|_http-vuln-cve2017-1001000: ERROR: Script execution failed (use -d to debug)
+|_http-server-header: Apache/2.2.8 (Ubuntu) DAV/2
+|_http-sql-injection: ERROR: Script execution failed (use -d to debug)
+| http-fileupload-exploiter: 
+|   
+|_    Couldn't find a file-type field.
+| http-csrf: 
+| Spidering limited to: maxdepth=3; maxpagecount=20; withinhost=192.168.56.102
+|   Found the following possible CSRF vulnerabilities: 
+|     
+|     Path: http://192.168.56.102:80/dvwa/
+|     Form id: 
+|     Form action: login.php
+|     
+|     Path: http://192.168.56.102:80/dvwa/login.php
+|     Form id: 
+|     Form action: login.php
+|     
+|     Path: http://192.168.56.102:80/twiki/TWikiDocumentation.html
+|     Form id: 
+|     Form action: http://TWiki.org/cgi-bin/passwd/TWiki/WebHome
+|     
+|     Path: http://192.168.56.102:80/twiki/TWikiDocumentation.html
+|     Form id: 
+|     Form action: http://TWiki.org/cgi-bin/passwd/Main/WebHome
+|     
+|     Path: http://192.168.56.102:80/twiki/TWikiDocumentation.html
+|     Form id: 
+|     Form action: http://TWiki.org/cgi-bin/edit/TWiki/
+|     
+|     Path: http://192.168.56.102:80/twiki/TWikiDocumentation.html
+|     Form id: 
+|     Form action: http://TWiki.org/cgi-bin/view/TWiki/TWikiSkins
+|     
+|     Path: http://192.168.56.102:80/twiki/TWikiDocumentation.html
+|     Form id: 
+|_    Form action: http://TWiki.org/cgi-bin/manage/TWiki/ManagingWebs
+|_http-stored-xss: Couldn't find any stored XSS vulnerabilities.
+139/tcp  open  netbios-ssn Samba smbd 3.X - 4.X (workgroup: WORKGROUP)
+445/tcp  open  netbios-ssn Samba smbd 3.X - 4.X (workgroup: WORKGROUP)
+5432/tcp open  postgresql  PostgreSQL DB 8.3.0 - 8.3.7
+| ssl-ccs-injection: 
+|   VULNERABLE:
+|   SSL/TLS MITM vulnerability (CCS Injection)
+|     State: VULNERABLE
+|     Risk factor: High
+|       OpenSSL before 0.9.8za, 1.0.0 before 1.0.0m, and 1.0.1 before 1.0.1h
+|       does not properly restrict processing of ChangeCipherSpec messages,
+|       which allows man-in-the-middle attackers to trigger use of a zero
+|       length master key in certain OpenSSL-to-OpenSSL communications, and
+|       consequently hijack sessions or obtain sensitive information, via
+|       a crafted TLS handshake, aka the "CCS Injection" vulnerability.
+|           
+|     References:
+|       https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2014-0224
+|       http://www.openssl.org/news/secadv_20140605.txt
+|_      http://www.cvedetails.com/cve/2014-0224
+| ssl-poodle: 
+|   VULNERABLE:
+|   SSL POODLE information leak
+|     State: VULNERABLE
+|     IDs:  CVE:CVE-2014-3566  BID:70574
+|           The SSL protocol 3.0, as used in OpenSSL through 1.0.1i and other
+|           products, uses nondeterministic CBC padding, which makes it easier
+|           for man-in-the-middle attackers to obtain cleartext data via a
+|           padding-oracle attack, aka the "POODLE" issue.
+|     Disclosure date: 2014-10-14
+|     Check results:
+|       TLS_RSA_WITH_AES_128_CBC_SHA
+|     References:
+|       https://www.openssl.org/~bodo/ssl-poodle.pdf
+|       https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2014-3566
+|       https://www.imperialviolet.org/2014/10/14/poodle.html
+|_      https://www.securityfocus.com/bid/70574
+| ssl-dh-params: 
+|   VULNERABLE:
+|   Diffie-Hellman Key Exchange Insufficient Group Strength
+|     State: VULNERABLE
+|       Transport Layer Security (TLS) services that use Diffie-Hellman groups
+|       of insufficient strength, especially those using one of a few commonly
+|       shared groups, may be susceptible to passive eavesdropping attacks.
+|     Check results:
+|       WEAK DH GROUP 1
+|             Cipher Suite: TLS_DHE_RSA_WITH_3DES_EDE_CBC_SHA
+|             Modulus Type: Safe prime
+|             Modulus Source: Unknown/Custom-generated
+|             Modulus Length: 1024
+|             Generator Length: 8
+|             Public Key Length: 1024
+|     References:
+|_      https://weakdh.org
+| vulners: 
+|   cpe:/a:postgresql:postgresql:8.3: 
+|     	CVE-2013-1903	10.0	https://vulners.com/cve/CVE-2013-1903
+|     	CVE-2013-1902	10.0	https://vulners.com/cve/CVE-2013-1902
+|     	PACKETSTORM:216218	9.9	https://vulners.com/packetstorm/PACKETSTORM:216218	*EXPLOIT*
+|     	POSTGRESQL:CVE-2019-10211	9.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2019-10211
+|     	POSTGRESQL:CVE-2018-16850	9.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2018-16850
+|     	POSTGRESQL:CVE-2017-7546	9.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2017-7546
+|     	POSTGRESQL:CVE-2015-3166	9.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2015-3166
+|     	POSTGRESQL:CVE-2015-0244	9.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2015-0244
+|     	PACKETSTORM:189316	9.8	https://vulners.com/packetstorm/PACKETSTORM:189316	*EXPLOIT*
+|     	CVE-2019-10211	9.8	https://vulners.com/cve/CVE-2019-10211
+|     	CVE-2015-3166	9.8	https://vulners.com/cve/CVE-2015-3166
+|     	CVE-2015-0244	9.8	https://vulners.com/cve/CVE-2015-0244
+|     	CNVD-2020-02196	9.8	https://vulners.com/cnvd/CNVD-2020-02196
+|     	CNVD-2017-26577	9.8	https://vulners.com/cnvd/CNVD-2017-26577
+|     	B675EF91-A407-518F-9D46-5325ACF11AAC	9.8	https://vulners.com/githubexploit/B675EF91-A407-518F-9D46-5325ACF11AAC	*EXPLOIT*
+|     	1337DAY-ID-39921	9.8	https://vulners.com/zdt/1337DAY-ID-39921	*EXPLOIT*
+|     	POSTGRESQL:CVE-2016-7048	9.3	https://vulners.com/postgresql/POSTGRESQL:CVE-2016-7048
+|     	CVE-2016-7048	9.3	https://vulners.com/cve/CVE-2016-7048
+|     	CNVD-2020-02193	9.3	https://vulners.com/cnvd/CNVD-2020-02193
+|     	POSTGRESQL:CVE-2018-1115	9.1	https://vulners.com/postgresql/POSTGRESQL:CVE-2018-1115
+|     	POSTGRESQL:CVE-2016-3065	9.1	https://vulners.com/postgresql/POSTGRESQL:CVE-2016-3065
+|     	CVE-2018-1115	9.1	https://vulners.com/cve/CVE-2018-1115
+|     	CNVD-2018-13765	9.1	https://vulners.com/cnvd/CNVD-2018-13765
+|     	POSTGRESQL:CVE-2019-10164	9.0	https://vulners.com/postgresql/POSTGRESQL:CVE-2019-10164
+|     	POSTGRESQL:CVE-2026-6638	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-6638
+|     	POSTGRESQL:CVE-2026-6637	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-6637
+|     	POSTGRESQL:CVE-2026-6477	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-6477
+|     	POSTGRESQL:CVE-2026-6475	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-6475
+|     	POSTGRESQL:CVE-2026-6473	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-6473
+|     	POSTGRESQL:CVE-2026-6460	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-6460
+|     	POSTGRESQL:CVE-2026-2006	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-2006
+|     	POSTGRESQL:CVE-2026-2005	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-2005
+|     	POSTGRESQL:CVE-2026-2004	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-2004
+|     	POSTGRESQL:CVE-2026-19385	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-19385
+|     	POSTGRESQL:CVE-2026-18447	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-18447
+|     	POSTGRESQL:CVE-2026-18408	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-18408
+|     	POSTGRESQL:CVE-2026-16239	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-16239
+|     	POSTGRESQL:CVE-2026-16238	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-16238
+|     	POSTGRESQL:CVE-2026-15742	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-15742
+|     	POSTGRESQL:CVE-2026-15741	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-15741
+|     	POSTGRESQL:CVE-2026-14680	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-14680
+|     	POSTGRESQL:CVE-2026-14677	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-14677
+|     	POSTGRESQL:CVE-2026-14676	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-14676
+|     	POSTGRESQL:CVE-2026-14671	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-14671
+|     	POSTGRESQL:CVE-2026-14670	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-14670
+|     	POSTGRESQL:CVE-2026-14669	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-14669
+|     	POSTGRESQL:CVE-2026-14664	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-14664
+|     	POSTGRESQL:CVE-2026-14662	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-14662
+|     	POSTGRESQL:CVE-2026-120151	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-120151
+|     	POSTGRESQL:CVE-2026-120150	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-120150
+|     	POSTGRESQL:CVE-2026-120149	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-120149
+|     	POSTGRESQL:CVE-2026-120147	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-120147
+|     	POSTGRESQL:CVE-2026-120145	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-120145
+|     	POSTGRESQL:CVE-2026-120144	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-120144
+|     	POSTGRESQL:CVE-2026-120143	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-120143
+|     	POSTGRESQL:CVE-2026-120142	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-120142
+|     	POSTGRESQL:CVE-2026-120141	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-120141
+|     	POSTGRESQL:CVE-2026-120139	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-120139
+|     	POSTGRESQL:CVE-2026-116336	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-116336
+|     	POSTGRESQL:CVE-2026-116335	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-116335
+|     	POSTGRESQL:CVE-2026-116332	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-116332
+|     	POSTGRESQL:CVE-2026-116331	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-116331
+|     	POSTGRESQL:CVE-2026-116330	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-116330
+|     	POSTGRESQL:CVE-2026-116329	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-116329
+|     	POSTGRESQL:CVE-2026-116328	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-116328
+|     	POSTGRESQL:CVE-2026-116326	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-116326
+|     	POSTGRESQL:CVE-2026-116323	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-116323
+|     	POSTGRESQL:CVE-2026-116320	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-116320
+|     	POSTGRESQL:CVE-2026-116319	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-116319
+|     	POSTGRESQL:CVE-2026-116318	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-116318
+|     	POSTGRESQL:CVE-2026-116317	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-116317
+|     	POSTGRESQL:CVE-2026-116316	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-116316
+|     	POSTGRESQL:CVE-2026-116315	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-116315
+|     	POSTGRESQL:CVE-2026-116314	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-116314
+|     	POSTGRESQL:CVE-2026-116309	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-116309
+|     	POSTGRESQL:CVE-2026-116307	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-116307
+|     	POSTGRESQL:CVE-2026-116306	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-116306
+|     	POSTGRESQL:CVE-2026-116304	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-116304
+|     	POSTGRESQL:CVE-2025-8715	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2025-8715
+|     	POSTGRESQL:CVE-2025-8714	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2025-8714
+|     	POSTGRESQL:CVE-2024-7348	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2024-7348
+|     	POSTGRESQL:CVE-2024-10979	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2024-10979
+|     	POSTGRESQL:CVE-2023-5869	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2023-5869
+|     	POSTGRESQL:CVE-2023-39417	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2023-39417
+|     	POSTGRESQL:CVE-2022-1552	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2022-1552
+|     	POSTGRESQL:CVE-2021-32027	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2021-32027
+|     	POSTGRESQL:CVE-2020-25695	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2020-25695
+|     	POSTGRESQL:CVE-2019-10208	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2019-10208
+|     	POSTGRESQL:CVE-2019-10127	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2019-10127
+|     	POSTGRESQL:CVE-2018-1058	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2018-1058
+|     	POSTGRESQL:CVE-2017-7547	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2017-7547
+|     	POSTGRESQL:CVE-2015-0243	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2015-0243
+|     	POSTGRESQL:CVE-2015-0242	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2015-0242
+|     	POSTGRESQL:CVE-2015-0241	8.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2015-0241
+|     	KS:POST-POSTGRESQL-EXPLOITS-CVE_2026_2005_PGCRYPTO_HEAP_OVERFLOW	8.8	https://vulners.com/kittysploit/KS:POST-POSTGRESQL-EXPLOITS-CVE_2026_2005_PGCRYPTO_HEAP_OVERFLOW	*EXPLOIT*
+|     	F271E10E-74F6-5C2A-953B-E052B8E053FC	8.8	https://vulners.com/githubexploit/F271E10E-74F6-5C2A-953B-E052B8E053FC	*EXPLOIT*
+|     	ED27B691-4DE2-5312-B7A3-D6769B7BA9F8	8.8	https://vulners.com/githubexploit/ED27B691-4DE2-5312-B7A3-D6769B7BA9F8	*EXPLOIT*
+|     	E6196ADE-34FF-5006-A848-73FAC6420B4F	8.8	https://vulners.com/githubexploit/E6196ADE-34FF-5006-A848-73FAC6420B4F	*EXPLOIT*
+|     	CVE-2026-6637	8.8	https://vulners.com/cve/CVE-2026-6637
+|     	CVE-2026-6477	8.8	https://vulners.com/cve/CVE-2026-6477
+|     	CVE-2026-6475	8.8	https://vulners.com/cve/CVE-2026-6475
+|     	CVE-2026-6473	8.8	https://vulners.com/cve/CVE-2026-6473
+|     	CVE-2020-25695	8.8	https://vulners.com/cve/CVE-2020-25695
+|     	CVE-2019-10127	8.8	https://vulners.com/cve/CVE-2019-10127
+|     	CVE-2015-0243	8.8	https://vulners.com/cve/CVE-2015-0243
+|     	CVE-2015-0242	8.8	https://vulners.com/cve/CVE-2015-0242
+|     	CVE-2015-0241	8.8	https://vulners.com/cve/CVE-2015-0241
+|     	CNVD-2017-26578	8.8	https://vulners.com/cnvd/CNVD-2017-26578
+|     	CD0191FC-C029-5599-8FDA-D95CD76AD7D0	8.8	https://vulners.com/gitee/CD0191FC-C029-5599-8FDA-D95CD76AD7D0	*EXPLOIT*
+|     	C7506505-1150-5E5A-8FAF-A8AC109E20A5	8.8	https://vulners.com/githubexploit/C7506505-1150-5E5A-8FAF-A8AC109E20A5	*EXPLOIT*
+|     	B49600A6-B130-55AB-BBE9-5FF0474D9BD2	8.8	https://vulners.com/githubexploit/B49600A6-B130-55AB-BBE9-5FF0474D9BD2	*EXPLOIT*
+|     	AAAF0097-9145-50F6-9408-4F1ADA28EAF9	8.8	https://vulners.com/githubexploit/AAAF0097-9145-50F6-9408-4F1ADA28EAF9	*EXPLOIT*
+|     	9FCDCFDF-8A2A-5ED9-86AE-DA78DC5022D2	8.8	https://vulners.com/githubexploit/9FCDCFDF-8A2A-5ED9-86AE-DA78DC5022D2	*EXPLOIT*
+|     	99838E1D-84A6-58EA-8E34-F4763490C7DA	8.8	https://vulners.com/githubexploit/99838E1D-84A6-58EA-8E34-F4763490C7DA	*EXPLOIT*
+|     	91D61EEB-813D-5A43-A0B7-5CF9DD1C9F1F	8.8	https://vulners.com/githubexploit/91D61EEB-813D-5A43-A0B7-5CF9DD1C9F1F	*EXPLOIT*
+|     	89EA5F2E-7042-5C6B-87AE-439E3F41312B	8.8	https://vulners.com/githubexploit/89EA5F2E-7042-5C6B-87AE-439E3F41312B	*EXPLOIT*
+|     	822D8C1D-52D9-54FE-B91C-C0BC6126E5EA	8.8	https://vulners.com/githubexploit/822D8C1D-52D9-54FE-B91C-C0BC6126E5EA	*EXPLOIT*
+|     	751B640D-0553-5C7C-8078-DF916AE09578	8.8	https://vulners.com/githubexploit/751B640D-0553-5C7C-8078-DF916AE09578	*EXPLOIT*
+|     	72141B6D-977F-53FD-8AD5-51AF9F540F61	8.8	https://vulners.com/githubexploit/72141B6D-977F-53FD-8AD5-51AF9F540F61	*EXPLOIT*
+|     	6F158E5F-3CBE-56FA-A74F-9F514E0ACA33	8.8	https://vulners.com/sploithound/6F158E5F-3CBE-56FA-A74F-9F514E0ACA33	*EXPLOIT*
+|     	6585F25A-D705-53D3-ADAC-BC4390959601	8.8	https://vulners.com/githubexploit/6585F25A-D705-53D3-ADAC-BC4390959601	*EXPLOIT*
+|     	51B81254-24C5-5257-A039-7523547EC221	8.8	https://vulners.com/githubexploit/51B81254-24C5-5257-A039-7523547EC221	*EXPLOIT*
+|     	0EC9A618-6649-5865-974D-61A43F5636D2	8.8	https://vulners.com/githubexploit/0EC9A618-6649-5865-974D-61A43F5636D2	*EXPLOIT*
+|     	POSTGRESQL:CVE-2018-10915	8.5	https://vulners.com/postgresql/POSTGRESQL:CVE-2018-10915
+|     	POSTGRESQL:CVE-2013-1900	8.5	https://vulners.com/postgresql/POSTGRESQL:CVE-2013-1900
+|     	POSTGRESQL:CVE-2010-1169	8.5	https://vulners.com/postgresql/POSTGRESQL:CVE-2010-1169
+|     	CVE-2010-1447	8.5	https://vulners.com/cve/CVE-2010-1447
+|     	CVE-2010-1169	8.5	https://vulners.com/cve/CVE-2010-1169
+|     	CNVD-2020-02199	8.5	https://vulners.com/cnvd/CNVD-2020-02199
+|     	POSTGRESQL:CVE-2016-5423	8.3	https://vulners.com/postgresql/POSTGRESQL:CVE-2016-5423
+|     	CVE-2016-5423	8.3	https://vulners.com/cve/CVE-2016-5423
+|     	POSTGRESQL:CVE-2026-6478	8.2	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-6478
+|     	POSTGRESQL:CVE-2026-2007	8.2	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-2007
+|     	POSTGRESQL:CVE-2026-14679	8.2	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-14679
+|     	CVE-2026-6478	8.2	https://vulners.com/cve/CVE-2026-6478
+|     	POSTGRESQL:CVE-2026-6464	8.1	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-6464
+|     	POSTGRESQL:CVE-2026-14668	8.1	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-14668
+|     	POSTGRESQL:CVE-2026-14661	8.1	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-14661
+|     	POSTGRESQL:CVE-2026-120148	8.1	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-120148
+|     	POSTGRESQL:CVE-2025-1094	8.1	https://vulners.com/postgresql/POSTGRESQL:CVE-2025-1094
+|     	POSTGRESQL:CVE-2021-23214	8.1	https://vulners.com/postgresql/POSTGRESQL:CVE-2021-23214
+|     	POSTGRESQL:CVE-2020-25694	8.1	https://vulners.com/postgresql/POSTGRESQL:CVE-2020-25694
+|     	POSTGRESQL:CVE-2018-10925	8.1	https://vulners.com/postgresql/POSTGRESQL:CVE-2018-10925
+|     	POSTGRESQL:CVE-2017-15098	8.1	https://vulners.com/postgresql/POSTGRESQL:CVE-2017-15098
+|     	FC1D41BA-69D2-5303-B8A5-BD03641263C8	8.1	https://vulners.com/githubexploit/FC1D41BA-69D2-5303-B8A5-BD03641263C8	*EXPLOIT*
+|     	D0DF9BE5-0FD0-55AD-8B78-C13D7E73820A	8.1	https://vulners.com/githubexploit/D0DF9BE5-0FD0-55AD-8B78-C13D7E73820A	*EXPLOIT*
+|     	CVE-2021-23214	8.1	https://vulners.com/cve/CVE-2021-23214
+|     	CVE-2020-25694	8.1	https://vulners.com/cve/CVE-2020-25694
+|     	CNVD-2020-63992	8.1	https://vulners.com/cnvd/CNVD-2020-63992
+|     	CNVD-2020-02195	8.1	https://vulners.com/cnvd/CNVD-2020-02195
+|     	7B12EAF5-EBAC-5606-A1F6-EDF65F8B168D	8.1	https://vulners.com/githubexploit/7B12EAF5-EBAC-5606-A1F6-EDF65F8B168D	*EXPLOIT*
+|     	53C2CAF7-EEAD-5529-8250-EACEA16708FA	8.1	https://vulners.com/githubexploit/53C2CAF7-EEAD-5529-8250-EACEA16708FA	*EXPLOIT*
+|     	45CBB37E-6F66-58F4-ABB7-AD79A4446CD8	8.1	https://vulners.com/githubexploit/45CBB37E-6F66-58F4-ABB7-AD79A4446CD8	*EXPLOIT*
+|     	1E2D7847-DCA6-5603-988F-CCEEF6558320	8.1	https://vulners.com/githubexploit/1E2D7847-DCA6-5603-988F-CCEEF6558320	*EXPLOIT*
+|     	17DE9F57-D387-52AA-A653-D9BAB20FA0A7	8.1	https://vulners.com/githubexploit/17DE9F57-D387-52AA-A653-D9BAB20FA0A7	*EXPLOIT*
+|     	POSTGRESQL:CVE-2026-116325	8.0	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-116325
+|     	POSTGRESQL:CVE-2024-0985	8.0	https://vulners.com/postgresql/POSTGRESQL:CVE-2024-0985
+|     	POSTGRESQL:CVE-2022-2625	8.0	https://vulners.com/postgresql/POSTGRESQL:CVE-2022-2625
+|     	POSTGRESQL:CVE-2019-3466	7.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2019-3466
+|     	POSTGRESQL:CVE-2019-10128	7.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2019-10128
+|     	CVE-2019-10128	7.8	https://vulners.com/cve/CVE-2019-10128
+|     	POSTGRESQL:CVE-2020-25696	7.6	https://vulners.com/postgresql/POSTGRESQL:CVE-2020-25696
+|     	POSTGRESQL:CVE-2026-6479	7.5	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-6479
+|     	POSTGRESQL:CVE-2017-7548	7.5	https://vulners.com/postgresql/POSTGRESQL:CVE-2017-7548
+|     	POSTGRESQL:CVE-2017-7486	7.5	https://vulners.com/postgresql/POSTGRESQL:CVE-2017-7486
+|     	POSTGRESQL:CVE-2017-7484	7.5	https://vulners.com/postgresql/POSTGRESQL:CVE-2017-7484
+|     	POSTGRESQL:CVE-2016-2193	7.5	https://vulners.com/postgresql/POSTGRESQL:CVE-2016-2193
+|     	POSTGRESQL:CVE-2016-0773	7.5	https://vulners.com/postgresql/POSTGRESQL:CVE-2016-0773
+|     	POSTGRESQL:CVE-2015-3167	7.5	https://vulners.com/postgresql/POSTGRESQL:CVE-2015-3167
+|     	CVE-2026-6479	7.5	https://vulners.com/cve/CVE-2026-6479
+|     	CVE-2017-7484	7.5	https://vulners.com/cve/CVE-2017-7484
+|     	CVE-2016-0773	7.5	https://vulners.com/cve/CVE-2016-0773
+|     	CVE-2016-0768	7.5	https://vulners.com/cve/CVE-2016-0768
+|     	CVE-2015-3167	7.5	https://vulners.com/cve/CVE-2015-3167
+|     	CNVD-2017-26579	7.5	https://vulners.com/cnvd/CNVD-2017-26579
+|     	CNVD-2017-22338	7.5	https://vulners.com/cnvd/CNVD-2017-22338
+|     	CNVD-2017-06930	7.5	https://vulners.com/cnvd/CNVD-2017-06930
+|     	POSTGRESQL:CVE-2020-14350	7.3	https://vulners.com/postgresql/POSTGRESQL:CVE-2020-14350
+|     	POSTGRESQL:CVE-2020-10733	7.3	https://vulners.com/postgresql/POSTGRESQL:CVE-2020-10733
+|     	EDB-ID:45184	7.3	https://vulners.com/exploitdb/EDB-ID:45184	*EXPLOIT*
+|     	CVE-2017-14798	7.3	https://vulners.com/cve/CVE-2017-14798
+|     	POSTGRESQL:CVE-2026-6476	7.2	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-6476
+|     	POSTGRESQL:CVE-2026-6471	7.2	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-6471
+|     	POSTGRESQL:CVE-2026-6467	7.2	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-6467
+|     	POSTGRESQL:CVE-2026-120153	7.2	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-120153
+|     	POSTGRESQL:CVE-2026-116313	7.2	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-116313
+|     	POSTGRESQL:CVE-2023-2454	7.2	https://vulners.com/postgresql/POSTGRESQL:CVE-2023-2454
+|     	POSTGRESQL:CVE-2017-12172	7.2	https://vulners.com/postgresql/POSTGRESQL:CVE-2017-12172
+|     	7FC65BF6-915D-5B79-BD75-C1019BBA822F	7.2	https://vulners.com/githubexploit/7FC65BF6-915D-5B79-BD75-C1019BBA822F	*EXPLOIT*
+|     	POSTGRESQL:CVE-2020-14349	7.1	https://vulners.com/postgresql/POSTGRESQL:CVE-2020-14349
+|     	POSTGRESQL:CVE-2016-5424	7.1	https://vulners.com/postgresql/POSTGRESQL:CVE-2016-5424
+|     	CVE-2016-5424	7.1	https://vulners.com/cve/CVE-2016-5424
+|     	CNVD-2020-64266	7.1	https://vulners.com/cnvd/CNVD-2020-64266
+|     	POSTGRESQL:CVE-2019-10210	7.0	https://vulners.com/postgresql/POSTGRESQL:CVE-2019-10210
+|     	POSTGRESQL:CVE-2018-1053	7.0	https://vulners.com/postgresql/POSTGRESQL:CVE-2018-1053
+|     	CVE-2019-10210	7.0	https://vulners.com/cve/CVE-2019-10210
+|     	PACKETSTORM:148884	6.9	https://vulners.com/packetstorm/PACKETSTORM:148884	*EXPLOIT*
+|     	EXPLOITPACK:6F8D33BC4F1C65AE0911D23B5E6EB665	6.9	https://vulners.com/exploitpack/EXPLOITPACK:6F8D33BC4F1C65AE0911D23B5E6EB665	*EXPLOIT*
+|     	1337DAY-ID-30875	6.9	https://vulners.com/zdt/1337DAY-ID-30875	*EXPLOIT*
+|     	POSTGRESQL:CVE-2013-0255	6.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2013-0255
+|     	POSTGRESQL:CVE-2012-0868	6.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2012-0868
+|     	POSTGRESQL:CVE-2009-3231	6.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2009-3231
+|     	CVE-2013-0255	6.8	https://vulners.com/cve/CVE-2013-0255
+|     	CVE-2012-0868	6.8	https://vulners.com/cve/CVE-2012-0868
+|     	CVE-2009-3231	6.8	https://vulners.com/cve/CVE-2009-3231
+|     	SSV:19018	6.5	https://vulners.com/seebug/SSV:19018	*EXPLOIT*
+|     	SSV:15097	6.5	https://vulners.com/seebug/SSV:15097	*EXPLOIT*
+|     	POSTGRESQL:CVE-2026-14663	6.5	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-14663
+|     	POSTGRESQL:CVE-2026-116333	6.5	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-116333
+|     	POSTGRESQL:CVE-2021-3677	6.5	https://vulners.com/postgresql/POSTGRESQL:CVE-2021-3677
+|     	POSTGRESQL:CVE-2021-32029	6.5	https://vulners.com/postgresql/POSTGRESQL:CVE-2021-32029
+|     	POSTGRESQL:CVE-2021-32028	6.5	https://vulners.com/postgresql/POSTGRESQL:CVE-2021-32028
+|     	POSTGRESQL:CVE-2020-1720	6.5	https://vulners.com/postgresql/POSTGRESQL:CVE-2020-1720
+|     	POSTGRESQL:CVE-2019-10129	6.5	https://vulners.com/postgresql/POSTGRESQL:CVE-2019-10129
+|     	POSTGRESQL:CVE-2018-1052	6.5	https://vulners.com/postgresql/POSTGRESQL:CVE-2018-1052
+|     	POSTGRESQL:CVE-2017-15099	6.5	https://vulners.com/postgresql/POSTGRESQL:CVE-2017-15099
+|     	POSTGRESQL:CVE-2014-0065	6.5	https://vulners.com/postgresql/POSTGRESQL:CVE-2014-0065
+|     	POSTGRESQL:CVE-2014-0064	6.5	https://vulners.com/postgresql/POSTGRESQL:CVE-2014-0064
+|     	POSTGRESQL:CVE-2014-0063	6.5	https://vulners.com/postgresql/POSTGRESQL:CVE-2014-0063
+|     	POSTGRESQL:CVE-2014-0061	6.5	https://vulners.com/postgresql/POSTGRESQL:CVE-2014-0061
+|     	POSTGRESQL:CVE-2013-1899	6.5	https://vulners.com/postgresql/POSTGRESQL:CVE-2013-1899
+|     	POSTGRESQL:CVE-2012-3489	6.5	https://vulners.com/postgresql/POSTGRESQL:CVE-2012-3489
+|     	POSTGRESQL:CVE-2012-0866	6.5	https://vulners.com/postgresql/POSTGRESQL:CVE-2012-0866
+|     	POSTGRESQL:CVE-2010-4015	6.5	https://vulners.com/postgresql/POSTGRESQL:CVE-2010-4015
+|     	POSTGRESQL:CVE-2009-4136	6.5	https://vulners.com/postgresql/POSTGRESQL:CVE-2009-4136
+|     	POSTGRESQL:CVE-2009-3230	6.5	https://vulners.com/postgresql/POSTGRESQL:CVE-2009-3230
+|     	PACKETSTORM:180960	6.5	https://vulners.com/packetstorm/PACKETSTORM:180960	*EXPLOIT*
+|     	MSF:AUXILIARY-SCANNER-POSTGRES-POSTGRES_DBNAME_FLAG_INJECTION-	6.5	https://vulners.com/metasploit/MSF:AUXILIARY-SCANNER-POSTGRES-POSTGRES_DBNAME_FLAG_INJECTION-	*EXPLOIT*
+|     	EDB-ID:33571	6.5	https://vulners.com/exploitdb/EDB-ID:33571	*EXPLOIT*
+|     	CVE-2014-0065	6.5	https://vulners.com/cve/CVE-2014-0065
+|     	CVE-2014-0064	6.5	https://vulners.com/cve/CVE-2014-0064
+|     	CVE-2014-0063	6.5	https://vulners.com/cve/CVE-2014-0063
+|     	CVE-2014-0061	6.5	https://vulners.com/cve/CVE-2014-0061
+|     	CVE-2012-3489	6.5	https://vulners.com/cve/CVE-2012-3489
+|     	CVE-2012-0866	6.5	https://vulners.com/cve/CVE-2012-0866
+|     	CVE-2010-4015	6.5	https://vulners.com/cve/CVE-2010-4015
+|     	CVE-2010-0442	6.5	https://vulners.com/cve/CVE-2010-0442
+|     	POSTGRESQL:CVE-2015-5289	6.4	https://vulners.com/postgresql/POSTGRESQL:CVE-2015-5289
+|     	POSTGRESQL:CVE-2015-5288	6.4	https://vulners.com/postgresql/POSTGRESQL:CVE-2015-5288
+|     	CVE-2015-5288	6.4	https://vulners.com/cve/CVE-2015-5288
+|     	POSTGRESQL:CVE-2010-3433	6.0	https://vulners.com/postgresql/POSTGRESQL:CVE-2010-3433
+|     	POSTGRESQL:CVE-2010-1170	6.0	https://vulners.com/postgresql/POSTGRESQL:CVE-2010-1170
+|     	CVE-2010-3433	6.0	https://vulners.com/cve/CVE-2010-3433
+|     	CVE-2010-1170	6.0	https://vulners.com/cve/CVE-2010-1170
+|     	POSTGRESQL:CVE-2025-4207	5.9	https://vulners.com/postgresql/POSTGRESQL:CVE-2025-4207
+|     	POSTGRESQL:CVE-2025-12818	5.9	https://vulners.com/postgresql/POSTGRESQL:CVE-2025-12818
+|     	POSTGRESQL:CVE-2021-23222	5.9	https://vulners.com/postgresql/POSTGRESQL:CVE-2021-23222
+|     	POSTGRESQL:CVE-2017-7485	5.9	https://vulners.com/postgresql/POSTGRESQL:CVE-2017-7485
+|     	CNVD-2017-06931	5.9	https://vulners.com/cnvd/CNVD-2017-06931
+|     	POSTGRESQL:CVE-2009-4034	5.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2009-4034
+|     	POSTGRESQL:CVE-2010-1975	5.5	https://vulners.com/postgresql/POSTGRESQL:CVE-2010-1975
+|     	CVE-2010-1975	5.5	https://vulners.com/cve/CVE-2010-1975
+|     	POSTGRESQL:CVE-2026-6472	5.4	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-6472
+|     	POSTGRESQL:CVE-2026-16237	5.4	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-16237
+|     	POSTGRESQL:CVE-2026-116312	5.4	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-116312
+|     	POSTGRESQL:CVE-2026-116311	5.4	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-116311
+|     	POSTGRESQL:CVE-2024-10976	5.4	https://vulners.com/postgresql/POSTGRESQL:CVE-2024-10976
+|     	POSTGRESQL:CVE-2023-2455	5.4	https://vulners.com/postgresql/POSTGRESQL:CVE-2023-2455
+|     	CVE-2026-6472	5.4	https://vulners.com/cve/CVE-2026-6472
+|     	POSTGRESQL:CVE-2026-14672	5.3	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-14672
+|     	POSTGRESQL:CVE-2026-116322	5.3	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-116322
+|     	CVE-2011-2483	5.0	https://vulners.com/cve/CVE-2011-2483
+|     	POSTGRESQL:CVE-2014-0062	4.9	https://vulners.com/postgresql/POSTGRESQL:CVE-2014-0062
+|     	POSTGRESQL:CVE-2012-3488	4.9	https://vulners.com/postgresql/POSTGRESQL:CVE-2012-3488
+|     	CVE-2014-0062	4.9	https://vulners.com/cve/CVE-2014-0062
+|     	CVE-2012-3488	4.9	https://vulners.com/cve/CVE-2012-3488
+|     	POSTGRESQL:CVE-2014-0067	4.6	https://vulners.com/postgresql/POSTGRESQL:CVE-2014-0067
+|     	CVE-2014-0067	4.6	https://vulners.com/cve/CVE-2014-0067
+|     	POSTGRESQL:CVE-2023-5870	4.4	https://vulners.com/postgresql/POSTGRESQL:CVE-2023-5870
+|     	POSTGRESQL:CVE-2026-6575	4.3	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-6575
+|     	POSTGRESQL:CVE-2026-6474	4.3	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-6474
+|     	POSTGRESQL:CVE-2026-6470	4.3	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-6470
+|     	POSTGRESQL:CVE-2026-2003	4.3	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-2003
+|     	POSTGRESQL:CVE-2026-18024	4.3	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-18024
+|     	POSTGRESQL:CVE-2026-14678	4.3	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-14678
+|     	POSTGRESQL:CVE-2026-120154	4.3	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-120154
+|     	POSTGRESQL:CVE-2026-120152	4.3	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-120152
+|     	POSTGRESQL:CVE-2026-120146	4.3	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-120146
+|     	POSTGRESQL:CVE-2026-116327	4.3	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-116327
+|     	POSTGRESQL:CVE-2026-116321	4.3	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-116321
+|     	POSTGRESQL:CVE-2026-116310	4.3	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-116310
+|     	POSTGRESQL:CVE-2026-116308	4.3	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-116308
+|     	POSTGRESQL:CVE-2024-4317	4.3	https://vulners.com/postgresql/POSTGRESQL:CVE-2024-4317
+|     	POSTGRESQL:CVE-2023-5868	4.3	https://vulners.com/postgresql/POSTGRESQL:CVE-2023-5868
+|     	POSTGRESQL:CVE-2023-39418	4.3	https://vulners.com/postgresql/POSTGRESQL:CVE-2023-39418
+|     	POSTGRESQL:CVE-2021-3393	4.3	https://vulners.com/postgresql/POSTGRESQL:CVE-2021-3393
+|     	POSTGRESQL:CVE-2021-20229	4.3	https://vulners.com/postgresql/POSTGRESQL:CVE-2021-20229
+|     	POSTGRESQL:CVE-2019-10130	4.3	https://vulners.com/postgresql/POSTGRESQL:CVE-2019-10130
+|     	POSTGRESQL:CVE-2015-3165	4.3	https://vulners.com/postgresql/POSTGRESQL:CVE-2015-3165
+|     	POSTGRESQL:CVE-2014-8161	4.3	https://vulners.com/postgresql/POSTGRESQL:CVE-2014-8161
+|     	POSTGRESQL:CVE-2012-2143	4.3	https://vulners.com/postgresql/POSTGRESQL:CVE-2012-2143
+|     	POSTGRESQL:CVE-2012-0867	4.3	https://vulners.com/postgresql/POSTGRESQL:CVE-2012-0867
+|     	CVE-2026-6474	4.3	https://vulners.com/cve/CVE-2026-6474
+|     	CVE-2021-3393	4.3	https://vulners.com/cve/CVE-2021-3393
+|     	CVE-2015-3165	4.3	https://vulners.com/cve/CVE-2015-3165
+|     	CVE-2014-8161	4.3	https://vulners.com/cve/CVE-2014-8161
+|     	CVE-2012-2143	4.3	https://vulners.com/cve/CVE-2012-2143
+|     	8B99F26F-7E4B-52DB-AEE3-1D5FC0D160CD	4.3	https://vulners.com/gitee/8B99F26F-7E4B-52DB-AEE3-1D5FC0D160CD	*EXPLOIT*
+|     	06D0C38D-C4BF-53FB-A3AF-F6F83A71A24A	4.3	https://vulners.com/gitee/06D0C38D-C4BF-53FB-A3AF-F6F83A71A24A	*EXPLOIT*
+|     	POSTGRESQL:CVE-2026-14681	4.2	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-14681
+|     	POSTGRESQL:CVE-2026-14666	4.2	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-14666
+|     	POSTGRESQL:CVE-2024-10978	4.2	https://vulners.com/postgresql/POSTGRESQL:CVE-2024-10978
+|     	SSV:86117	4.0	https://vulners.com/seebug/SSV:86117	*EXPLOIT*
+|     	SSV:4928	4.0	https://vulners.com/seebug/SSV:4928	*EXPLOIT*
+|     	POSTGRESQL:CVE-2014-0066	4.0	https://vulners.com/postgresql/POSTGRESQL:CVE-2014-0066
+|     	POSTGRESQL:CVE-2014-0060	4.0	https://vulners.com/postgresql/POSTGRESQL:CVE-2014-0060
+|     	POSTGRESQL:CVE-2013-1901	4.0	https://vulners.com/postgresql/POSTGRESQL:CVE-2013-1901
+|     	POSTGRESQL:CVE-2012-2655	4.0	https://vulners.com/postgresql/POSTGRESQL:CVE-2012-2655
+|     	POSTGRESQL:CVE-2009-3229	4.0	https://vulners.com/postgresql/POSTGRESQL:CVE-2009-3229
+|     	POSTGRESQL:CVE-2009-0922	4.0	https://vulners.com/postgresql/POSTGRESQL:CVE-2009-0922
+|     	EDB-ID:32849	4.0	https://vulners.com/exploitdb/EDB-ID:32849	*EXPLOIT*
+|     	CVE-2014-0066	4.0	https://vulners.com/cve/CVE-2014-0066
+|     	CVE-2014-0060	4.0	https://vulners.com/cve/CVE-2014-0060
+|     	CVE-2012-2655	4.0	https://vulners.com/cve/CVE-2012-2655
+|     	CVE-2009-3229	4.0	https://vulners.com/cve/CVE-2009-3229
+|     	POSTGRESQL:CVE-2026-6469	3.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-6469
+|     	POSTGRESQL:CVE-2026-16241	3.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-16241
+|     	POSTGRESQL:CVE-2026-14673	3.8	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-14673
+|     	POSTGRESQL:CVE-2026-16240	3.7	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-16240
+|     	POSTGRESQL:CVE-2024-10977	3.7	https://vulners.com/postgresql/POSTGRESQL:CVE-2024-10977
+|     	POSTGRESQL:CVE-2022-41862	3.7	https://vulners.com/postgresql/POSTGRESQL:CVE-2022-41862
+|     	SSV:86921	3.5	https://vulners.com/seebug/SSV:86921	*EXPLOIT*
+|     	SSV:19322	3.5	https://vulners.com/seebug/SSV:19322	*EXPLOIT*
+|     	POSTGRESQL:CVE-2019-10209	3.5	https://vulners.com/postgresql/POSTGRESQL:CVE-2019-10209
+|     	PACKETSTORM:127092	3.5	https://vulners.com/packetstorm/PACKETSTORM:127092	*EXPLOIT*
+|     	EDB-ID:33729	3.5	https://vulners.com/exploitdb/EDB-ID:33729	*EXPLOIT*
+|     	CVE-2010-0733	3.5	https://vulners.com/cve/CVE-2010-0733
+|     	POSTGRESQL:CVE-2026-116303	3.1	https://vulners.com/postgresql/POSTGRESQL:CVE-2026-116303
+|     	POSTGRESQL:CVE-2025-8713	3.1	https://vulners.com/postgresql/POSTGRESQL:CVE-2025-8713
+|_    	POSTGRESQL:CVE-2025-12817	3.1	https://vulners.com/postgresql/POSTGRESQL:CVE-2025-12817
+MAC Address: 8E:C7:82:EA:6C:18 (Unknown)
+Service Info: Host:  metasploitable.localdomain; OS: Unix
+
+Host script results:
+|_smb-vuln-ms10-054: false
+|_smb-vuln-regsvc-dos: ERROR: Script execution failed (use -d to debug)
+|_smb-vuln-ms10-061: false
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Mon Dec 21 06:49:06 2026 -- 1 IP address (1 host up) scanned in 40.39 seconds

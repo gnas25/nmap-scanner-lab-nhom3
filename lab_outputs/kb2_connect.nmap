@@ -1,0 +1,12 @@
+# Nmap 7.99 scan initiated Mon Dec 21 06:47:59 2026 as: /usr/lib/nmap/nmap -sT -p 21,22,80,81 --reason -oN /home/lilzieus/nmap_lab/outputs/kb2_connect.nmap 192.168.56.102
+Nmap scan report for 192.168.56.102
+Host is up, received arp-response (0.000080s latency).
+
+PORT   STATE  SERVICE   REASON
+21/tcp open   ftp       syn-ack
+22/tcp open   ssh       syn-ack
+80/tcp open   http      syn-ack
+81/tcp closed hosts2-ns conn-refused
+MAC Address: 8E:C7:82:EA:6C:18 (Unknown)
+
+# Nmap done at Mon Dec 21 06:47:59 2026 -- 1 IP address (1 host up) scanned in 0.61 seconds

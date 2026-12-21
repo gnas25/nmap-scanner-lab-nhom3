@@ -1,0 +1,14 @@
+# Nmap 7.99 scan initiated Mon Dec 21 06:50:17 2026 as: /usr/lib/nmap/nmap -sS -p 80 --script /home/lilzieus/nmap_lab/custom_scripts/http-sec-headers.nse -oN /home/lilzieus/nmap_lab/outputs/custom_nse_headers.nmap 192.168.56.102
+Nmap scan report for 192.168.56.102
+Host is up (0.000036s latency).
+
+PORT   STATE SERVICE
+80/tcp open  http
+| http-sec-headers: 
+|   x-frame-options: THIEU (Chua cau hinh)
+|   content-security-policy: THIEU (Chua cau hinh)
+|   strict-transport-security: THIEU (Chua cau hinh)
+|_  x-content-type-options: THIEU (Chua cau hinh)
+MAC Address: 8E:C7:82:EA:6C:18 (Unknown)
+
+# Nmap done at Mon Dec 21 06:50:18 2026 -- 1 IP address (1 host up) scanned in 0.75 seconds

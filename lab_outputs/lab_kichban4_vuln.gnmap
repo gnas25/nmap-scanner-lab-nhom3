@@ -1,0 +1,4 @@
+# Nmap 7.99 scan initiated Mon Dec 21 06:48:26 2026 as: /usr/lib/nmap/nmap -sS -sV --script vuln --script-timeout 15s -p 21,25,80,139,445,5432 -oA /home/lilzieus/nmap_lab/outputs/lab_kichban4_vuln 192.168.56.102
+Host: 192.168.56.102 ()	Status: Up
+Host: 192.168.56.102 ()	Ports: 21/open/tcp//ftp//vsftpd 2.3.4/, 25/open/tcp//smtp//Postfix smtpd/, 80/open/tcp//http//Apache httpd 2.2.8 ((Ubuntu) DAV|2)/, 139/open/tcp//netbios-ssn//Samba smbd 3.X - 4.X (workgroup: WORKGROUP)/, 445/open/tcp//netbios-ssn//Samba smbd 3.X - 4.X (workgroup: WORKGROUP)/, 5432/open/tcp//postgresql//PostgreSQL DB 8.3.0 - 8.3.7/
+# Nmap done at Mon Dec 21 06:49:06 2026 -- 1 IP address (1 host up) scanned in 40.39 seconds
