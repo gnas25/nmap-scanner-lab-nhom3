@@ -1,7 +1,8 @@
 # Nghiên cứu công cụ Nmap Scanner và Thực nghiệm
 
 > **Học viện Kỹ thuật Mật mã (ACTVN / KMA)** – Khoa An toàn thông tin  
-> **Học phần:** Lập trình kịch bản  3 
+> **Học phần:** Lập trình kịch bản  
+> **Thực hiện:** Nhóm 3  
 > **Năm học:** 2026
 
 ---
@@ -11,7 +12,7 @@
 Kho mã nguồn này chứa toàn bộ công cụ lập trình kịch bản tự động hóa, tập lệnh NSE tùy biến, kịch bản dựng môi trường phòng thí nghiệm cô lập và dữ liệu kết quả thực nghiệm thật của đề tài **"Nghiên cứu công cụ Nmap scanner và thực nghiệm"**.
 
 Các thành phần chính trong dự án bao gồm:
-- **`nmap_auto_scanner.py`**: Công cụ dòng lệnh (CLI) viết bằng **Python 3 thuần** (chỉ sử dụng thư viện chuẩn, không phụ thuộc gói bên ngoài) giúp kiểm soát đầu vào an toàn chống *Command Injection*, tự động điều phối Nmap theo 4 hồ sơ quét (`discovery`, `quick`, `service`, `vuln`), phân tích cú pháp XML chuẩn (`-oX -`), gán nhãn mức độ rủi ro sơ bộ và xuất đồng thời 3 định dạng báo cáo (**JSON**, **CSV UTF-8-SIG**, **HTML**).
+- **`nmap_auto_scanner.py`**: Công cụ dòng lệnh (CLI) viết bằng **Python 3 thuần** (chỉ sử dụng thư viện chuẩn, không phụ thuộc gói bên ngoài) giúp kiểm soát đầu vào an toàn chống *Command Injection* và *Argument Injection*, tự động điều phối Nmap theo 4 hồ sơ quét (`discovery`, `quick`, `service`, `vuln`), phân tích cú pháp XML chuẩn (`-oX -`), gán nhãn mức độ rủi ro sơ bộ và xuất đồng thời 3 định dạng báo cáo (**JSON**, **CSV UTF-8-SIG**, **HTML**).
 - **`custom_scripts/http-sec-headers.nse`**: Tập lệnh NSE tùy biến viết bằng ngôn ngữ **Lua** để kiểm tra sự tồn tại của 4 HTTP Security Headers quan trọng (`X-Frame-Options`, `Content-Security-Policy`, `Strict-Transport-Security`, `X-Content-Type-Options`) trên máy chủ Web.
 - **`scripts/setup_docker_lab.sh`**: Tập lệnh dựng nhanh mô hình Lab ảo hóa nhẹ trên **1 máy ảo Kali Linux kết hợp Docker** (mạng cầu nối cô lập `br-nmaplab` dải `192.168.56.0/24`) với 2 máy mục tiêu (`target1-msf2` và `target2-fw`).
 - **`scripts/run_all_scans.sh`**: Tập lệnh tái lập tự động toàn bộ 5 kịch bản thực nghiệm Nmap, thu gói tin `.pcap` đối chứng trên Wireshark, chạy công cụ Python và kiểm thử NSE tùy biến.
@@ -24,7 +25,7 @@ Các thành phần chính trong dự án bao gồm:
 ## 2. Cấu trúc thư mục
 
 ```text
-MANGUON/
+nmap-scanner-lab-nhom3/
 ├── README.md                                 # Tài liệu hướng dẫn cài đặt và vận hành
 ├── requirements.txt                          # Yêu cầu thư viện Python (chỉ dùng Standard Library)
 ├── .gitignore                                # Quy tắc loại trừ tệp tạm khi đẩy lên GitHub
@@ -77,14 +78,14 @@ MANGUON/
 ### 4.1. Yêu cầu môi trường
 - **Hệ điều hành:** Kali Linux (khuyến nghị) hoặc Ubuntu/Debian Linux (có quyền `sudo`).
 - **Công cụ:** `nmap` (`>= 7.90`), `python3` (`>= 3.8`), `docker.io`, `tcpdump` / `wireshark`, `git`.
-- **Thư viện Python ngoài:** **Không cần cài thêm** (chương trình sử dụng 100% Python Standard Library: `argparse`, `csv`, `datetime`, `html`, `ipaddress`, `json`, `os`, `shutil`, `subprocess`, `sys`, `xml.etree.ElementTree`).
+- **Thư viện Python ngoài:** **Không cần cài thêm** (chương trình sử dụng 100% Python Standard Library: `argparse`, `csv`, `datetime`, `html`, `ipaddress`, `json`, `os`, `re`, `shutil`, `subprocess`, `sys`, `xml.etree.ElementTree`).
 
 ### 4.2. Cài đặt nhanh môi trường Lab bằng 1 lệnh
 
 ```bash
 # 1. Sao chép kho mã nguồn về máy
-git clone <URL_REPO_GITHUB>
-cd MANGUON
+git clone https://github.com/gnas25/nmap-scanner-lab-nhom3.git
+cd nmap-scanner-lab-nhom3
 
 # 2. Cấp quyền thực thi cho các script
 chmod +x scripts/setup_docker_lab.sh scripts/run_all_scans.sh
@@ -116,9 +117,9 @@ python3 nmap_auto_scanner.py --help
 
 | Tham số | Mô tả | Giá trị hỗ trợ / mặc định |
 |---|---|---|
-| `-t`, `--target` | *(Bắt buộc)* Địa chỉ IP, dải CIDR hoặc tên miền mục tiêu (có kiểm tra chống Command Injection) | Ví dụ: `192.168.56.102`, `192.168.56.0/24` |
+| `-t`, `--target` | *(Bắt buộc)* Địa chỉ IP, dải CIDR hoặc tên miền mục tiêu (có kiểm tra chống Command/Argument Injection) | Ví dụ: `192.168.56.102`, `192.168.56.0/24` |
 | `-m`, `--mode` | Hồ sơ quét dựng sẵn | `discovery`, `quick`, `service` *(mặc định)*, `vuln` |
-| `-p`, `--ports` | Chỉ định danh sách hoặc dải cổng mục tiêu | Ví dụ: `21,22,25,80,445,3306` hoặc `1-1000` |
+| `-p`, `--ports` | Chỉ định danh sách hoặc dải cổng mục tiêu (có kiểm tra định dạng hợp lệ) | Ví dụ: `21,22,25,80,445,3306` hoặc `1-1000` |
 | `-T`, `--timing` | Chế độ điều chỉnh tốc độ quét Nmap | `T0`, `T1`, `T2`, `T3`, `T4`, `T5` |
 | `-o`, `--outdir` | Thư mục lưu bộ 3 tệp báo cáo (`.json`, `.csv`, `.html`) | Mặc định: `reports` |
 
@@ -148,7 +149,7 @@ firefox reports/nmap_vuln_*.html
 
 ### 5.2. Chạy kiểm thử đơn vị (Unit Test) cho công cụ Python
 
-Không cần khởi chạy Docker hoặc Nmap, có thể chạy ngay trên Windows hoặc Linux để kiểm chứng logic chống Command Injection, phân tích XML và xuất 3 định dạng báo cáo:
+Không cần khởi chạy Docker hoặc Nmap, có thể chạy ngay trên Windows hoặc Linux để kiểm chứng logic chống Command/Argument Injection, kiểm tra định dạng cổng, phân tích XML, phân loại rủi ro và xuất 3 định dạng báo cáo:
 
 ```bash
 python3 test_scanner.py

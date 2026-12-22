@@ -38,7 +38,7 @@ docker run -d --name target1-msf2 \
   --hostname metasploitable2 \
   --network nmap_lab_net \
   --ip 192.168.56.102 \
-  -it tleemcjr/metasploitable2 \
+  -t tleemcjr/metasploitable2 \
   sh -c "/bin/services.sh; tail -f /dev/null"
 
 echo "=== [5/6] Khoi chay target2-fw (192.168.56.103) kem SSH, Nginx, iptables ==="

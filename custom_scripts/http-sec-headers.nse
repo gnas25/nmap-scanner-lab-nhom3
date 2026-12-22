@@ -7,7 +7,7 @@ Kiem tra su ton tai cua cac HTTP Security Headers co ban tren may chu Web
 (X-Frame-Options, Content-Security-Policy, Strict-Transport-Security, X-Content-Type-Options).
 ]]
 
-author = "Nhom 3 - Hoc vien Ky thuat Mat ma (AT210421)"
+author = "Nhom 3 - Hoc vien Ky thuat Mat ma (HVKTMM)"
 license = "Same as Nmap--See https://nmap.org/book/man-legal.html"
 categories = {"discovery", "safe"}
 

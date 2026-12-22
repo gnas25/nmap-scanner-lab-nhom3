@@ -1,4 +1,4 @@
 # Cong cu nmap_auto_scanner.py su dung 100% Python 3 Standard Library (>= 3.8).
 # Khong can cai dat them thu vien ngoai qua pip.
 # Cac thu vien chuan duoc su dung:
-#   argparse, csv, datetime, html, ipaddress, json, os, shutil, subprocess, sys, xml.etree.ElementTree
+#   argparse, csv, datetime, html, ipaddress, json, os, re, shutil, subprocess, sys, xml.etree.ElementTree
