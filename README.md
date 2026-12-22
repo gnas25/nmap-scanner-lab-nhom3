@@ -1,8 +1,7 @@
 # Nghiên cứu công cụ Nmap Scanner và Thực nghiệm
 
 > **Học viện Kỹ thuật Mật mã (ACTVN / KMA)** – Khoa An toàn thông tin  
-> **Học phần:** Lập trình kịch bản  
-> **Thực hiện:** Nhóm 3 (Cao Trọng Hiếu – AT210421 và các thành viên)  
+> **Học phần:** Lập trình kịch bản  3 
 > **Năm học:** 2026
 
 ---
