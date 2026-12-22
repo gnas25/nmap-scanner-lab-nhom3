@@ -18,7 +18,6 @@ Các thành phần chính trong dự án bao gồm:
 - **`scripts/run_all_scans.sh`**: Tập lệnh tái lập tự động toàn bộ 5 kịch bản thực nghiệm Nmap, thu gói tin `.pcap` đối chứng trên Wireshark, chạy công cụ Python và kiểm thử NSE tùy biến.
 - **`lab_outputs/`**: Bộ dữ liệu kết quả thực nghiệm chạy trực tiếp trên Kali Linux (`Nmap 7.99`, `Python 3.14.7`) gồm các tệp `.nmap`, `.xml`, `.gnmap`, `.pcap` và báo cáo `.json`, `.csv`, `.html`.
 
-> **Lưu ý đạo đức và pháp lý:** Toàn bộ mã nguồn và tập lệnh trong kho lưu trữ này chỉ phục vụ mục đích học tập, nghiên cứu khoa học và kiểm thử bảo mật trong môi trường Lab ảo hóa cô lập hoặc hệ thống đã được cấp phép bằng văn bản. Nghiêm cấm sử dụng để rà quét trái phép hạ tầng mạng của tổ chức, cá nhân khác.
 
 ---
 
