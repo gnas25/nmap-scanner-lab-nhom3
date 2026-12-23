@@ -30,6 +30,20 @@ nmap-scanner-lab-nhom3/
 ├── .gitignore                                # Quy tắc loại trừ tệp tạm khi đẩy lên GitHub
 ├── nmap_auto_scanner.py                      # Công cụ Python tự động hóa Nmap & xuất báo cáo
 ├── test_scanner.py                           # Bộ kiểm thử đơn vị (Unit Test) cho công cụ Python
+├── images/                                   # Sơ đồ kiến trúc và ảnh chụp kết quả thực nghiệm thật
+│   ├── 00_lab_architecture.png               # Sơ đồ kiến trúc mạng Lab cô lập (Kali VM + Docker)
+│   ├── 01_lab_setup_docker.png               # Trạng thái Docker containers và cầu nối br-nmaplab
+│   ├── 02_lab_ping_versions.png              # Kiểm tra kết nối ICMP, ARP & phiên bản công cụ
+│   ├── 03_kb1_host_discovery_terminal.png    # Kịch bản 1: Host Discovery (-PR, -PE, -PS)
+│   ├── 04_kb1_host_discovery_wireshark.png   # Kịch bản 1: Bắt gói ARP/ICMP trên Wireshark
+│   ├── 05_kb2_syn_connect_scan.png           # Kịch bản 2: So sánh -sS và -sT kèm Wireshark
+│   ├── 06_kb2_udp_fin_scan.png               # Kịch bản 2: Quét UDP (-sU) và FIN (-sF) kèm Wireshark
+│   ├── 07_kb3_service_os_detection.png       # Kịch bản 3: Nhận diện dịch vụ (-sV) & OS (-O)
+│   ├── 08_kb4_vuln_nse.png                   # Kịch bản 4: Rà quét lỗ hổng NSE (--script vuln)
+│   ├── 09_kb4_nmap_vulners_cve.png           # Kịch bản 4: Liệt kê CVE/CVSS qua nmap-vulners
+│   ├── 10_kb5_firewall_evasion.png           # Kịch bản 5: Tường lửa iptables & kỹ thuật né tránh
+│   ├── 11_python_scanner_terminal.png        # Thực thi nmap_auto_scanner.py trên Terminal
+│   └── 12_python_scanner_html_report.png     # Báo cáo HTML trực quan xuất từ công cụ Python
 ├── custom_scripts/
 │   └── http-sec-headers.nse                  # Tập lệnh NSE tùy biến kiểm tra HTTP Security Headers
 ├── scripts/
@@ -184,7 +198,66 @@ Toàn bộ kết quả `.nmap`, `.xml`, `.gnmap`, `.pcap` và báo cáo Python s
 
 ---
 
-## 6. Dọn dẹp môi trường Lab sau khi thực nghiệm
+## 6. Hình ảnh thực nghiệm trực quan
+
+Toàn bộ ảnh chụp màn hình dưới đây được thu thập trực tiếp từ môi trường Lab thực tế trên Kali Linux (`Nmap 7.99`, `Python 3.14.7`, `Wireshark`, mạng cầu nối Docker cô lập `br-nmaplab` dải `192.168.56.0/24`), khớp hoàn toàn với dữ liệu gốc lưu trong thư mục `lab_outputs/`.
+
+### 6.1. Mô hình kiến trúc và kiểm tra môi trường Lab
+
+![Sơ đồ kiến trúc mạng Lab cô lập](images/00_lab_architecture.png)
+*Hình 1. Sơ đồ kiến trúc mô hình mạng Lab thực nghiệm cô lập (Kali VM + Docker `br-nmaplab`).*
+
+![Trạng thái container Docker và mạng br-nmaplab](images/01_lab_setup_docker.png)
+*Hình 2. Trạng thái hai container mục tiêu (`target1-msf2`: `192.168.56.102`, `target2-fw`: `192.168.56.103`) và cầu nối `br-nmaplab`.*
+
+![Kiểm tra ping và phiên bản công cụ](images/02_lab_ping_versions.png)
+*Hình 3. Kiểm tra kết nối ICMP, bảng láng giềng ARP và phiên bản công cụ (`Nmap 7.99`, `Python 3.14.7`).*
+
+### 6.2. Kịch bản 1: Khám phá máy chủ đang hoạt động (Host Discovery)
+
+![Kịch bản 1 Host Discovery Terminal](images/03_kb1_host_discovery_terminal.png)
+*Hình 4. Kết quả khám phá máy chủ bằng các kỹ thuật `-PR`, `-PE`, `-PS` kèm tùy chọn `--reason`.*
+
+![Kịch bản 1 Wireshark ARP ICMP](images/04_kb1_host_discovery_wireshark.png)
+*Hình 5. Gói tin ARP Request/Reply và ICMP thu được trên Wireshark (`lab_outputs/kb1_discovery.pcap`).*
+
+### 6.3. Kịch bản 2: So sánh kỹ thuật quét cổng TCP SYN, Connect, UDP và FIN
+
+![Kịch bản 2 SYN và Connect Scan kèm Wireshark](images/05_kb2_syn_connect_scan.png)
+*Hình 6. Đối chứng kết quả Terminal và gói tin Wireshark giữa TCP SYN Scan (`-sS`) và TCP Connect Scan (`-sT`).*
+
+![Kịch bản 2 UDP và FIN Scan kèm Wireshark](images/06_kb2_udp_fin_scan.png)
+*Hình 7. Quét cổng UDP (`-sU`) và TCP FIN (`-sF`) đối chứng gói tin ICMP Port Unreachable (`lab_outputs/kb2_udp_fin.pcap`).*
+
+### 6.4. Kịch bản 3: Nhận diện phiên bản dịch vụ (`-sV`) và hệ điều hành (`-O`)
+
+![Kịch bản 3 Service và OS Detection](images/07_kb3_service_os_detection.png)
+*Hình 8. Kết quả nhận diện phiên bản dịch vụ và dấu vân tay TCP/IP dự đoán hệ điều hành trên `192.168.56.102`.*
+
+### 6.5. Kịch bản 4: Rà quét lỗ hổng bảo mật với NSE và `nmap-vulners`
+
+![Kịch bản 4 NSE vuln](images/08_kb4_vuln_nse.png)
+*Hình 9. Phát hiện lỗ hổng nghiêm trọng (như `vsftpd 2.3.4 backdoor` – CVE-2011-2523, `ssl-dh-params`) bằng `--script "vuln and not vulners"`.*
+
+![Kịch bản 4 nmap-vulners CVE CVSS](images/09_kb4_nmap_vulners_cve.png)
+*Hình 10. Liệt kê mã CVE và điểm CVSS (`mincvss=7.0`) thông qua tập lệnh `nmap-vulners`.*
+
+### 6.6. Kịch bản 5: Đánh giá tường lửa `iptables` và kỹ thuật né tránh
+
+![Kịch bản 5 Tường lửa và né tránh kèm Wireshark](images/10_kb5_firewall_evasion.png)
+*Hình 11. Đối chứng quét `-sS`/`-sA` qua `iptables` cùng gói tin phân mảnh (`-f`) và mồi nhử (`-D`) trên Wireshark (`lab_outputs/kb5_evasion.pcap`).*
+
+### 6.7. Công cụ tự động hóa Python (`nmap_auto_scanner.py`)
+
+![Thực thi nmap_auto_scanner.py trên Terminal](images/11_python_scanner_terminal.png)
+*Hình 12. Thực thi `nmap_auto_scanner.py` ở chế độ `-m vuln` và xuất bộ ba báo cáo JSON, CSV, HTML.*
+
+![Báo cáo HTML xuất từ nmap_auto_scanner.py](images/12_python_scanner_html_report.png)
+*Hình 13. Giao diện báo cáo HTML trực quan phân mức rủi ro và tổng hợp ghi chú NSE.*
+
+---
+
+## 7. Dọn dẹp môi trường Lab sau khi thực nghiệm
 
 ```bash
 docker rm -f target1-msf2 target2-fw
